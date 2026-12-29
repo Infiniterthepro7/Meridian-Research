@@ -1,0 +1,18 @@
+{
+  "run_utc": "2026-12-17T23:55:15",
+  "raw_tables": 18,
+  "exception_count": 9806,
+  "manifest_pass_count": 16,
+  "manifest_file_count": 17,
+  "loans_canonical": 8264,
+  "borrower_ids": 7242,
+  "true_npa_ratio": 0.03784330270758915,
+  "true_npa_rupees": 368788124.63,
+  "gross_loan_book_rupees": 9745135816.49,
+  "warehouse_differences": 84,
+  "notes": [
+    "No raw source files are altered.",
+    "September loan balance is an estimate because the delivery has no September principal snapshot.",
+    "Fuzzy customer matching is deliberately not performed."
+  ]
+}

@@ -1,0 +1,393 @@
+Meridian Crest Bank
+H U B B A L L I  Z O N E  ·  P R O J E C T  E K AT R A
+MC
+A  D A T A  E N G I N E E R I N G  C A S E  S T U D Y  I N  R E T A I L  B A N K I N G
+One Loan Book,
+Two Answers
+A bank merger, a rushed data migration, and two departments
+that cannot agree on how many loans have gone bad.
+Can the Board trust its own numbers about bad loans, and
+what should it do once it can?
+S TAG E  0
+Create the structure
+S TAG E  1
+Can we trust the
+data?
+S TAG E  2
+How bad is the loan
+book, really?
+S TAG E  3
+What should the
+Board do?
+DEVELOPED  BY  TALENCIAGLOBAL   ·  Context document · November 2026
+Meridian Crest Bank, Pavanpur Urban Co-operative Bank and every person in this case are fictional. The data is simulated. The facts
+about Indian banking are real, and their sources are listed at the end.\n2Meridian Crest Bank · Hubballi Zone case study · Developed by Talenciaglobal
+0 1
+The story in one page
+Meridian Crest Bank is a private bank based in Bengaluru. In October 2025 it took over a small, struggling co-operative
+bank in north Karnataka called Pavanpur Urban Co-operative Bank. Pavanpur's 18 branches became Meridian Crest
+branches overnight. So did its customers and its loans.
+In February 2026, an outside vendor moved Pavanpur's loan records into Meridian Crest's computer system. The work
+ran six weeks late. It was signed off in a hurry, two days before the financial year closed.
+Now, eight months later, Meridian Crest has a problem. Two of its own departments have measured the same thing and
+got different answers: the share of loans in the zone that have gone bad.
+F I N A N C E  SAYS
+3.1%
+"Our number is right."
+R I SK  SAYS
+4.4%
+"No, ours is."
+T H E  GA P
+₹13.7 crore
+of loans one team counts as bad
+and the other does not
+On 14 December 2026, the Board's risk committee meets to make three decisions:
+1 Where to send 25 recovery officers. These are the staff who chase borrowers who have stopped paying.
+2 Which branches should lose the power to approve loans on their own.
+3 Whether the bank's data is ready for new RBI rules that start on 1 April 2027.
+Every one of these decisions depends on knowing which loans are really bad, and where they are. Right now, nobody
+knows.
+Your job: find out what is true, prove it, and tell the Board what to do.
+0 2
+Banking in ﬁve minutes
+You don't need to be a banker for this case. You do need to understand these
+ideas, because everything in the case is built on them.
+A loan and its EMIs
+When a bank lends money, the borrower pays it back in fixed monthly amounts called EMIs (equated monthly
+instalments). Each EMI has a due date. If the full EMI is not paid by its due date, that money is overdue.
+Days past due (DPD)
+The bank measures how late a loan is with one number: days past due. DPD is the age, in days, of the oldest amount
+still unpaid. The count starts on the due date itself: an EMI unpaid at the end of its due date is already 1 day past due.1
+Paying part of an EMI does not stop the clock. The clock stops only when the oldest unpaid amount is cleared in full.
+Money that comes in pays off the oldest dues first.\n3Meridian Crest Bank · Hubballi Zone case study · Developed by Talenciaglobal
+E X A MPL E
+Ravi's personal loan
+Ravi's EMI is ₹10,000, due on the 5th of every month.
+DUE  DATE EMI  DUE RAVI  PAID
+5 August ₹10,000 ₹10,000
+5 September ₹10,000 ₹6,000
+5 October ₹10,000 nothing
+On 31 October, the oldest unpaid money is the ₹4,000 left over from 5 September. That makes Ravi 57 days past
+due SMA1, not 27. His September payment did not stop the clock, because it was not paid in full.
+If Ravi had paid ₹10,000 on 5 October, that money would first clear the ₹4,000 from September. The remaining
+₹6,000 would go towards October. His oldest unpaid amount would then be ₹4,000 from 5 October, and he would
+be 27 days past due SMA0.
+From "late" to "bad"
+The Reserve Bank of India RBI sorts every loan into a category based on its DPD1
+Standard SMA-0 SMA-1 SMA-2 NPA
+SMA stands for special mention account: an early-warning category. NPA stands for non-performing asset: a loan that has
+stopped earning for the bank.
+The borrower rule
+The RBI looks at the borrower, not each loan on its own.2 If one of a person's loans becomes an NPA, all of that
+person's loans with the bank count as NPAs.
+E X A MPL E
+Ravi also has a car loan with the bank, which he pays on time. If his personal loan crosses 90 days past due, his
+car loan becomes an NPA too.
+This means the bank must know which loans belong to the same person. That sounds simple, until the same person
+appears in the system twice, under two different customer IDs.
+The headline number
+Banks report their bad loans as the gross NPA ratio:
+Gross NPA ratio  =  rupees outstanding in NPA loans  ÷  rupees outstanding in all loans
+If a zone has ₹1,000 crore of loans and ₹31 crore of them are NPAs, its gross NPA ratio is 3.1%. Note that it is calculated
+in rupees, not by counting loans.
+0 DAYS
+Fully up to date
+1–30 DAYS
+Slightly late
+31–60 DAYS
+Getting worse
+61–90 DAYS
+Close to going bad
+MORE THAN 90
+A bad loan\n4Meridian Crest Bank · Hubballi Zone case study · Developed by Talenciaglobal
+0 3
+Why this matters now
+THE  INDUSTRY
+Indian banks are in good
+shape overall
+The share of bad loans across
+banks fell to 1.8% in March 2026,
+the lowest in decades.3 Against
+that, a zone at 3.1% or 4.4% stands
+out. Which of the two it is makes a
+real difference to how the Board
+sees it.
+CONSOLIDATION
+Small co-operative banks
+are being merged into
+bigger ones
+The RBI approved several such
+mergers in 2025 and 2026.4 When
+two banks merge, their records
+have to merge too. Customer IDs,
+branch codes and product names
+all clash.
+REGULATION
+New rules from April 2027
+depend on good data
+From 1 April 2027, banks must set
+money aside for losses they
+expect, not only for losses that
+have already happened.5 That
+needs accurate records for every
+single loan. Advisory firms agree
+the hardest part is the data, not the
+calculation.6 BCG notes that
+mergers have left several banks
+running loans across stitched-
+together systems, each with its
+own old customer IDs.7
+Meridian Crest is exactly that bank.
+0 4
+The bank and the merger
+THE  ACQUIRER
+Meridian Crest Bank Ltd.
+A private bank founded in 1946 and based in
+Bengaluru.
+About 420 branches across Karnataka, Maharashtra,
+Goa and Telangana.
+Retail loans: home loans, loans against property,
+vehicle loans, personal loans, gold loans and small
+business MSME loans.
+One core banking system for the whole bank. In this
+case we call it CBSM.
+THE  BANK  TAKEN  OVER
+Pavanpur Urban Co-operative Bank
+A 62-year-old co-operative bank with 18 branches in
+north Karnataka. Four of them have since been
+merged into nearby branches.
+Its bad loans had stayed above 9% for three years,
+and its capital was running low.
+It ran its own, older banking software. We call it CBS
+P.
+It became part of Meridian Crest on 1 October 2025.
+The Hubballi Zone
+After the merger, Meridian Crest grouped its north Karnataka branches into one zone.
+40
+branches: 26 original Meridian
+Crest and 14 former Pavanpur
+~8,270
+retail loans
+~₹975 cr
+still to be repaid\n5Meridian Crest Bank · Hubballi Zone case study · Developed by Talenciaglobal
+What the vendor said
+When the move to CBSM was finished, the vendor signed off with this note:
+FROM Migration vendor
+TO Meridian Crest Bank, IT Department
+SUBJECT Pavanpur migration: handover and sign-off
+"All active loan accounts have been migrated with balances matched at portfolio level. Customer, branch
+and product codes have been mapped to Meridian Crest masters. Minor format variations in legacy ﬁelds
+have been retained for audit trail."
+Read it carefully. "Matched at portfolio level" means the grand totals matched. It does not say that every individual loan
+is correct. "Minor format variations" does not say how many, or where. Nobody at Meridian Crest has checked.
+0 5
+The note that started it
+FROM Meenakshi Rao, Chief Risk Officer
+TO Project Ekatra data team
+DATE 30 November 2026
+SUBJECT Hubballi Zone: two NPA numbers
+I cannot take two numbers to the Board. I need one number, and I need to know why the other one is
+wrong: in rupees, not adjectives.
+Before you give me any number, show me that the data under it is complete and correct. The committee
+will decide where 25 ofﬁcers go, and which branch managers lose their lending powers, based on what
+you give me. If the data is wrong, we send people to the wrong branches and punish the wrong managers.
+I need your work by 12 December.
+Meenakshi Rao
+0 6
+Your role
+You are a data engineer at Meridian Crest's IT services partner. You work on Project Ekatra. Ekatra means "unified".
+The project is building one trusted source of loan data for the whole bank.
+The Hubballi Zone is the first zone the project is tackling, and the CRO's note has come to your team. Your work has
+three parts.
+1
+Make the data trustworthy
+Load what the bank's systems send
+you. Find every problem. Fix each
+one with a rule you can explain, or
+flag it if it can't be fixed. Prove that
+no loan and no rupee went missing
+on the way.
+2
+Answer the CRO's questions
+Work out the true share of bad loans,
+and explain exactly why Finance and
+Risk got different answers. Show
+where the loan book is heading and
+which branches carry the risk.
+3
+Give the Board something it
+can act on
+Build a model, a dashboard and a
+clear recommendation, each backed
+by numbers that tie back to the
+source data.\n6Meridian Crest Bank · Hubballi Zone case study · Developed by Talenciaglobal
+You decide how to handle each problem you find, and you write down why. In a bank, a number you
+cannot explain is a number nobody can use.
+0 7
+What you are given
+Data dictionary
+data_dictionary.pdf  describes all 18 tables you will build: each column's name, meaning and data type, and each
+table's primary key and foreign keys. You will use it to create the database structure before loading any data.
+Data from the bank's systems · 18 files, for MySQL
+GROUP FILES WHAT  THEY  CONTAIN
+Reference data regions · branches · products ·
+officers
+The zone's regions, every branch either bank has
+used, the loan products, and the staff who approve
+loans.
+Customers customers · customer_contacts ·
+legacy_id_map
+Every customer record from both banks, their phone
+numbers and addresses, and the vendor's mapping
+of old Pavanpur customer numbers to new ones.
+Loans and
+payments
+loan_accounts · disbursements ·
+collateral · emi_schedule ·
+repayments · nach_mandates
+Every loan in the zone on 31 October 2026, each
+payout made, the security held, every EMI due,
+every payment attempt, and the borrowers' auto-
+debit instructions.
+Reports and
+pipeline
+finance_npa_oct2026 ·
+risk_npa_oct2026 ·
+cbs_extract_oct2026 ·
+dw_snapshot_oct2026 · load_manifest
+Finance's and Risk's loan-by-loan lists behind 3.1%
+and 4.4%, the October data as the core system sent
+it and as the warehouse loaded it, and the manifest
+stating what each file should contain.
+Reference ﬁles · for Excel
+FILE WHAT  IT  CONTAINS
+delegation_matrix.xlsx The largest loan an officer of each grade may approve, for each product.
+rbi_norms_reference.xlsx The DPD categories and the money the bank must set aside for each.
+branch_targets.xlsx How much each branch was expected to lend this year.\n7Meridian Crest Bank · Hubballi Zone case study · Developed by Talenciaglobal
+0 8
+The work, stage by stage
+The work runs in one direction. Each stage uses what you built in the stage
+before it.
+STAG E  0
+Create the structure
+MySQL →
+STAG E  1
+Load and clean the
+data
+MySQL
+→
+STAG E  2
+Analyse and export
+results
+MySQL
+→
+STAG E  3
+Model, dashboard
+and
+recommendation
+Excel
+STAG E  0 Create the structure MySQL
+Using the data dictionary, create the database and every table in MySQL, with its columns, data types and keys.
+Everything you load, clean and analyse will live in this structure.
+STAG E  1 Can we trust the data? MySQL
+Is the loan book complete and correct, loan by loan?
+The data comes from two banks' systems, joined in a rushed migration. It has passed through a warehouse that
+nobody has checked against the source. You load it into your structure, find every problem in it, and fix each one
+with a rule you can explain. Before any number goes to the Board, you must prove that what you are working with
+is right.
+STAG E  2 How bad is the loan book, really? MySQL  CSV
+Which loans are actually bad, and why do Finance and Risk disagree?
+Using your clean data, you work out how late every loan really is, from its EMIs and payments. You place every
+borrower in the right RBI category and explain the gap between the two reports, rupee by rupee. You also look
+ahead: which loans are getting worse, whether some kinds of lending perform worse than others, and which
+customers are showing early signs of trouble. You export your results as CSV files for Stage 3.
+STAG E  3 What should the Board do? Excel
+Where should the 25 ofﬁcers go? Which branches should lose their lending powers? What must be ﬁxed before
+April 2027?
+Using the results you exported and the bank's reference files, you build a working model in Excel, then a
+dashboard the CRO can use without you. You finish with a recommendation the committee can act on.\n8Meridian Crest Bank · Hubballi Zone case study · Developed by Talenciaglobal
+0 9
+What you will deliver
+DELIVERABLE WHAT  IT  IS STAGE
+1 SQL script One .sql  file that runs from start to finish: creates the structure, loads
+the data, cleans it and runs every analysis. Each step is commented so a
+reviewer can follow it.
+Stage 0 to
+Stage 2
+2 Data quality log A table listing every problem you found, the rule you applied, the rows
+affected and the rupees involved, ending with a reconciliation back to
+the file's totals.
+Stage 1
+3 Result files The CSV files you export from your analysis. These are the only data
+your Excel work may use.
+Stage 2
+4 Excel workbook Your model, the four panels and a one-page dashboard for the CRO,
+built with lookups, pivot tables and charts.
+Stage 3
+5 Recommendation One page addressed to the Board's risk committee. It states the true
+figure, explains why both reports were wrong, and recommends what
+the committee should do, with numbers behind every claim.
+Stage 3
+Dashboard = Exported results = SQL output = Bank's source files
+Every number must tie back. A figure on your dashboard must match a figure in your exported results. That
+figure must match the output of your SQL script, which in turn must reconcile to the bank's source files.
+1 0
+How the case runs
+STEP  1
+Guided session · 3 hours
+Your mentor sets out the case and works through parts
+of it with you. You start Stage 0, Stage 1 and Stage 2 in
+the session.
+STEP  2
+After the session
+You complete the remaining work on your own and
+submit all five deliverables by the deadline your mentor
+gives you.\n9Meridian Crest Bank · Hubballi Zone case study · Developed by Talenciaglobal
+1 1
+Words you will meet
+Amalgamation
+When one bank takes over another and the two become a
+single bank.
+Core banking system CBS
+The main computer system where a bank keeps its
+accounts, loans and payments.
+Data warehouse
+A separate database where data is copied for reporting and
+analysis.
+DPD
+Days past due: the age, in days, of a loan's oldest unpaid
+amount.
+EMI
+Equated monthly instalment: the fixed monthly repayment on
+a loan.
+Gross NPA ratio
+NPA rupees outstanding ÷ all loan rupees outstanding.
+IFSC
+An 11-character code that identifies every bank branch in
+India.
+Migration
+Moving data from an old system to a new one.
+NPA
+Non-performing asset: a loan more than 90 days past due.
+PAN
+Permanent Account Number: a 10-character tax ID unique to
+each person or company.
+Recovery officer
+Bank staff who follow up with borrowers who have stopped
+paying.
+SMA
+Special mention account: a loan that is late but not yet an
+NPA.
+Sources
+ Canara Bank, consumer education literature on SMA and NPA classification, issued under RBI's circular of 12 November 2021. canarabank.bank.
+in/documents/d/guest/consumer-20education-20literature-20npa_sma
+ Reserve Bank of India, Master Circular on Income Recognition, Asset Classification and Provisioning pertaining to Advances, para 4.2.7, "Asset
+classification to be borrower-wise and not facility-wise" 1 October 2021. rbi.org.in/Scripts/BS_ViewMasCirculardetails.aspx?id=12171
+ The Print / PTI, "Banks' NPA at multi-decadal low of 1.8 per cent: RBI report" 30 June 2026. theprint.in/economy/banks-npa-at-multi-decadal-l
+ow-of-18pc-indian-financial-system-remains-resilient-rbi-report/2974112/
+ Reserve Bank of India, press release approving the voluntary amalgamation of The Mekhar Urban Co-op Bank Ltd. with Nagpur Nagarik
+Sahakari Bank Ltd. 23 April 2026. rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62609
+ Reserve Bank of India, Commercial Banks  Asset Classification, Provisioning and Income Recognition Directions, 2026 27 April 2026, in force
+from 1 April 2027. rbi.org.in/Scripts/NotificationUser.aspx?Id=13400
+ KPMG India, "Expected Credit Loss" May 2026. kpmg.com/in/en/insights/2026/05/expected-credit-loss.html
+ BCG, "Beyond Compliance: Eight Questions on ECL Readiness" 2026. bcg.com/publications/2026/india-eight-questions-on-ecl-readiness

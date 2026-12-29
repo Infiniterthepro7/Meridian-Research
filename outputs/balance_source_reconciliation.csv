@@ -1,0 +1,6 @@
+﻿source,source_rows,distinct_loan_ids,reported_balance_rupees,difference_vs_cbs_rupees
+loan_accounts,8366,8264,7419532108.340002,-2325603708.1499977
+cbs_extract_oct2026,8266,8266,9745135816.49,0.0
+dw_snapshot_oct2026,8235,8235,9690487458.87,-54648357.61999893
+finance_npa_oct2026,8266,8266,9745135816.49,0.0
+risk_npa_oct2026,8266,8266,9745135816.49,0.0

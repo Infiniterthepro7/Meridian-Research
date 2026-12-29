@@ -1,0 +1,1298 @@
+﻿table,rule,record_key,field,source_value,corrected_value,rupees,severity,detail
+customers,NAME_NORMALIZED,PV200018,customer_name,"MR.  KAMBLE, ARUN","MR. KAMBLE, ARUN",0,INFO,
+customers,PAN_NORMALIZED,PV200042,pan,VFGPF 1009 J,VFGPF1009J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200054,pan,hnzpc8393c,HNZPC8393C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200057,pan,VSHPA 2581 X,VSHPA2581X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200099,pan,ogtpp6299b,OGTPP6299B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV200111,customer_name,"SMT.  KAMBLE, REKHA","SMT. KAMBLE, REKHA",0,INFO,
+customers,PAN_NORMALIZED,PV200111,pan,DWFPI 3236 A,DWFPI3236A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV200114,customer_name,"SMT.  JOSHI, PRIYA","SMT. JOSHI, PRIYA",0,INFO,
+customers,NAME_NORMALIZED,PV200120,customer_name,"SMT.  HIREMATH, SHILPA.","SMT. HIREMATH, SHILPA.",0,INFO,
+customers,PAN_NORMALIZED,PV200120,pan,qdypz4610d,QDYPZ4610D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV200123,customer_name,"MR.  HIREMATH, HARISH","MR. HIREMATH, HARISH",0,INFO,
+customers,PAN_NORMALIZED,PV200123,pan,eqkps8943c,EQKPS8943C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV200138,customer_name,"TALWAR,  BASAVARAJ","TALWAR, BASAVARAJ",0,INFO,
+customers,PAN_NORMALIZED,PV200147,pan,jefpn8333b,JEFPN8333B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200189,pan,OVZPZ 7615 D,OVZPZ7615D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV200192,customer_name,"JADHAV,  VIDYA","JADHAV, VIDYA",0,INFO,
+customers,PAN_NORMALIZED,PV200192,pan,MSDPI 6833 C,MSDPI6833C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV200201,customer_name,"MR.  SHIROL, JOSEPH","MR. SHIROL, JOSEPH",0,INFO,
+customers,PAN_NORMALIZED,PV200201,pan,IGHPE 1684 L,IGHPE1684L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200204,pan,ugnpc3302j,UGNPC3302J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200216,pan,DPFPY 6569 I,DPFPY6569I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200234,pan,qqepq3612e,QQEPQ3612E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV200258,customer_name,"MR.  GUDI, GURURAJ","MR. GUDI, GURURAJ",0,INFO,
+customers,NAME_NORMALIZED,PV200324,customer_name,"SHIROL,  UMESH","SHIROL, UMESH",0,INFO,
+customers,PAN_NORMALIZED,PV200324,pan,xnupt2582a,XNUPT2582A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30000798,customer_name,Ramesh  Pujari ,Ramesh Pujari,0,INFO,
+customers,NAME_NORMALIZED,PV200399,customer_name,"BHAT,  POOJA","BHAT, POOJA",0,INFO,
+customers,NAME_NORMALIZED,PV200411,customer_name,"SMT.  JOSHI, LAKSHMI","SMT. JOSHI, LAKSHMI",0,INFO,
+customers,NAME_NORMALIZED,PV200420,customer_name,"KULKARNI,  MAHADEVI","KULKARNI, MAHADEVI",0,INFO,
+customers,PAN_NORMALIZED,PV200423,pan,WDRPK 8009 W,WDRPK8009W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200453,pan,kawpv3316q,KAWPV3316Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV200456,customer_name,"SMT.  BELAGALI, PRIYA","SMT. BELAGALI, PRIYA",0,INFO,
+customers,PAN_NORMALIZED,PV200540,pan,dfgpx4443w,DFGPX4443W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV200570,customer_name,"SMT.  KOTAGI, PARVATI","SMT. KOTAGI, PARVATI",0,INFO,
+customers,NAME_NORMALIZED,PV200579,customer_name,"MR.  MULLA, HANUMANT.","MR. MULLA, HANUMANT.",0,INFO,
+customers,PAN_NORMALIZED,PV200594,pan,arfpb5319s,ARFPB5319S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV200609,customer_name,"GOWDA,  ANIL","GOWDA, ANIL",0,INFO,
+customers,PAN_NORMALIZED,PV200609,pan,YIDPS 9126 U,YIDPS9126U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV200612,customer_name,"RAO,  SURESH","RAO, SURESH",0,INFO,
+customers,PAN_NORMALIZED,PV200627,pan,fqepa6503j,FQEPA6503J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV200639,customer_name,"MR.  JADHAV, VINAYAK","MR. JADHAV, VINAYAK",0,INFO,
+customers,PAN_NORMALIZED,PV200639,pan,NBVPF 3736 P,NBVPF3736P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30001596,customer_name,Mallikarjun  Desai ,Mallikarjun Desai,0,INFO,
+customers,NAME_NORMALIZED,PV200723,customer_name,"MR.  ULLAGADDI, SURESH","MR. ULLAGADDI, SURESH",0,INFO,
+customers,NAME_NORMALIZED,PV200768,customer_name,"NAIK,  SACHIN","NAIK, SACHIN",0,INFO,
+customers,NAME_NORMALIZED,PV200789,customer_name,"MR.  KOTAGI, SIDDAPPA","MR. KOTAGI, SIDDAPPA",0,INFO,
+customers,PAN_NORMALIZED,PV200807,pan,ookpc2565e,OOKPC2565E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200864,pan,IPAPO 8518 Z,IPAPO8518Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200867,pan,relpy2429c,RELPY2429C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200882,pan,pfgpc1270e,PFGPC1270E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200885,pan,qysph4450p,QYSPH4450P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30002135,customer_name,Mohammed  Bagewadi ,Mohammed Bagewadi,0,INFO,
+customers,NAME_NORMALIZED,PV200918,customer_name,"MR.  HEGDE, UMESH","MR. HEGDE, UMESH",0,INFO,
+customers,PAN_NORMALIZED,PV200918,pan,hxlpq5217i,HXLPQ5217I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200930,pan,MANPW 5697 F,MANPW5697F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV200942,customer_name,"KAMBLE,  SUNIL.","KAMBLE, SUNIL.",0,INFO,
+customers,PAN_NORMALIZED,PV200951,pan,JTMPR 1490 M,JTMPR1490M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200984,pan,gonpk8530y,GONPK8530Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV200987,pan,CMMPQ 6352 Q,CMMPQ6352Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201017,pan,aespu4391m,AESPU4391M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201023,pan,ldbpa3286c,LDBPA3286C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201026,customer_name,"PAWAR,  KAVERI","PAWAR, KAVERI",0,INFO,
+customers,NAME_NORMALIZED,PV201053,customer_name,"MR.  BADIGER, JOSEPH","MR. BADIGER, JOSEPH",0,INFO,
+customers,NAME_NORMALIZED,PV201056,customer_name,"MR.  BHAT, SHRIKANT","MR. BHAT, SHRIKANT",0,INFO,
+customers,PAN_NORMALIZED,PV201101,pan,varpn6892e,VARPN6892E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201107,customer_name,"MR.  PATIL, ANIL","MR. PATIL, ANIL",0,INFO,
+customers,NAME_NORMALIZED,PV201122,customer_name,"DESAI,  SUNIL","DESAI, SUNIL",0,INFO,
+customers,PAN_NORMALIZED,PV201143,pan,fejck9210s,FEJCK9210S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201161,customer_name,"MR.  JOSHI, SACHIN","MR. JOSHI, SACHIN",0,INFO,
+customers,PAN_NORMALIZED,PV201182,pan,fmzpf6752s,FMZPF6752S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201197,customer_name,"SMT.  BADIGER, USHA","SMT. BADIGER, USHA",0,INFO,
+customers,NAME_NORMALIZED,MC30002828,customer_name,Pradeep  Pujari ,Pradeep Pujari,0,INFO,
+customers,NAME_NORMALIZED,PV201236,customer_name,"SHETTY,  HARISH","SHETTY, HARISH",0,INFO,
+customers,PAN_NORMALIZED,PV201248,pan,ppupa7179f,PPUPA7179F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201260,pan,fadpm4059k,FADPM4059K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201284,pan,ocopc5101b,OCOPC5101B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201290,customer_name,"SANKESHWAR,  KIRAN","SANKESHWAR, KIRAN",0,INFO,
+customers,PAN_NORMALIZED,PV201302,pan,cwkpr6728k,CWKPR6728K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201317,customer_name,"MR.  HUBLIKAR, NAGARAJ","MR. HUBLIKAR, NAGARAJ",0,INFO,
+customers,PAN_NORMALIZED,PV201335,pan,hdupk1567o,HDUPK1567O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201341,customer_name,"KOTAGI,  MALLIKARJUN","KOTAGI, MALLIKARJUN",0,INFO,
+customers,PAN_NORMALIZED,PV201341,pan,frvpe6989a,FRVPE6989A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201383,pan,pbrps3361s,PBRPS3361S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201404,customer_name,"KAMBLE,  ASHA","KAMBLE, ASHA",0,INFO,
+customers,PAN_NORMALIZED,PV201404,pan,ZFRPA 7923 P,ZFRPA7923P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30003304,customer_name,Imran  Pawar ,Imran Pawar,0,INFO,
+customers,PAN_NORMALIZED,PV201440,pan,cfcps7479k,CFCPS7479K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201443,customer_name,"MR.  HUBLIKAR, SHARANAPPA","MR. HUBLIKAR, SHARANAPPA",0,INFO,
+customers,PAN_NORMALIZED,PV201458,pan,KCJPG 7920 N,KCJPG7920N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201461,pan,yulpf6638z,YULPF6638Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201473,customer_name,"SMT.  HOSAMANI, AYESHA","SMT. HOSAMANI, AYESHA",0,INFO,
+customers,NAME_NORMALIZED,PV201479,customer_name,"BHAT,  SHIVANAND","BHAT, SHIVANAND",0,INFO,
+customers,PAN_NORMALIZED,PV201488,pan,smgpn9753x,SMGPN9753X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201497,customer_name,"PATIL,  PRASHANT.","PATIL, PRASHANT.",0,INFO,
+customers,PAN_NORMALIZED,PV201527,pan,FVBPM 8646 F,FVBPM8646F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201605,customer_name,"GOWDA,  HANUMANT","GOWDA, HANUMANT",0,INFO,
+customers,PAN_NORMALIZED,PV201605,pan,epqpf9162m,EPQPF9162M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201611,pan,KGZPA 2492 T,KGZPA2492T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201638,pan,umdpp9796j,UMDPP9796J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201659,pan,FHOPW 4637 A,FHOPW4637A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201677,pan,JEQPV 5156 N,JEQPV5156N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201680,pan,wkrpj6390a,WKRPJ6390A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201704,customer_name,"TALWAR,  HANUMANT.","TALWAR, HANUMANT.",0,INFO,
+customers,NAME_NORMALIZED,PV201725,customer_name,"MR.  TALWAR, PRADEEP","MR. TALWAR, PRADEEP",0,INFO,
+customers,PAN_NORMALIZED,PV201725,pan,icvps7454z,ICVPS7454Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201728,pan,VJGPL 6196 X,VJGPL6196X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201746,customer_name,"NADAF,  CHANNABASAPPA","NADAF, CHANNABASAPPA",0,INFO,
+customers,PAN_NORMALIZED,PV201773,pan,cjhpt7536i,CJHPT7536I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201797,customer_name,"MR.  PATIL, ARUN","MR. PATIL, ARUN",0,INFO,
+customers,PAN_NORMALIZED,PV201812,pan,badpf4910s,BADPF4910S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201821,pan,EBRPE 1919 R,EBRPE1919R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201824,customer_name,"SMT.  CHAVAN, SHABANA","SMT. CHAVAN, SHABANA",0,INFO,
+customers,NAME_NORMALIZED,PV201845,customer_name,"NAYAK,  VINAYAK","NAYAK, VINAYAK",0,INFO,
+customers,PAN_NORMALIZED,PV201845,pan,KERPX 9063 V,KERPX9063V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201866,pan,lcfpa8435d,LCFPA8435D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201899,pan,zarpr7715d,ZARPR7715D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201902,pan,MZOPX 7703 T,MZOPX7703T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201932,pan,yllpc1647j,YLLPC1647J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201959,pan,bmcpi6694c,BMCPI6694C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201965,pan,TLTPO 2879 Z,TLTPO2879Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201971,customer_name,"SMT.  ANGADI, SUNITA","SMT. ANGADI, SUNITA",0,INFO,
+customers,PAN_NORMALIZED,PV201971,pan,rojpz3532l,ROJPZ3532L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201974,customer_name,"SMT.  DESAI, SHOBHA.","SMT. DESAI, SHOBHA.",0,INFO,
+customers,NAME_NORMALIZED,PV201977,customer_name,"BHAT,  JYOTI","BHAT, JYOTI",0,INFO,
+customers,PAN_NORMALIZED,PV201977,pan,QVJPQ 8543 P,QVJPQ8543P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV201992,pan,UYXPZ 3243 W,UYXPZ3243W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV201995,customer_name,"MR.  NADAF, RAGHAVENDRA.","MR. NADAF, RAGHAVENDRA.",0,INFO,
+customers,NAME_NORMALIZED,PV202007,customer_name,"PUJARI,  NEHA","PUJARI, NEHA",0,INFO,
+customers,NAME_NORMALIZED,PV202010,customer_name,"SMT.  HUBLIKAR, PARVATI","SMT. HUBLIKAR, PARVATI",0,INFO,
+customers,NAME_NORMALIZED,MC30004718,customer_name,Mary  Fernandes ,Mary Fernandes,0,INFO,
+customers,NAME_NORMALIZED,PV202040,customer_name,"MR.  MENASINKAI, HARISH","MR. MENASINKAI, HARISH",0,INFO,
+customers,NAME_NORMALIZED,PV202046,customer_name,"MR.  HEGDE, GIRISH","MR. HEGDE, GIRISH",0,INFO,
+customers,PAN_NORMALIZED,PV202046,pan,pbopx7110s,PBOPX7110S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202082,customer_name,"HOSAMANI,  ANIL","HOSAMANI, ANIL",0,INFO,
+customers,PAN_NORMALIZED,PV202082,pan,pwapk2203p,PWAPK2203P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202145,customer_name,"MR.  HOSAMANI, VINAYAK","MR. HOSAMANI, VINAYAK",0,INFO,
+customers,PAN_NORMALIZED,PV202157,pan,xmlpy7748j,XMLPY7748J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV202187,pan,wjrpn3540i,WJRPN3540I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202244,customer_name,"MR.  JADHAV, RAVI.","MR. JADHAV, RAVI.",0,INFO,
+customers,NAME_NORMALIZED,PV202268,customer_name,"SMT.  MADAR, KAVERI","SMT. MADAR, KAVERI",0,INFO,
+customers,PAN_NORMALIZED,PV202271,pan,tjcpt6005n,TJCPT6005N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202280,customer_name,"MR.  KOTAGI, PRAKASH","MR. KOTAGI, PRAKASH",0,INFO,
+customers,PAN_NORMALIZED,PV202289,pan,fngph4521m,FNGPH4521M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202331,customer_name,"KOTAGI,  JOSEPH","KOTAGI, JOSEPH",0,INFO,
+customers,NAME_NORMALIZED,MC30005516,customer_name,Ashok  Madar ,Ashok Madar,0,INFO,
+customers,NAME_NORMALIZED,PV202370,customer_name,"RAO,  NAGARAJ","RAO, NAGARAJ",0,INFO,
+customers,PAN_NORMALIZED,PV202373,pan,jxfpm6020u,JXFPM6020U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV202376,pan,WGMPH 7039 L,WGMPH7039L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV202430,pan,OBGPP 7190 S,OBGPP7190S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202439,customer_name,"MR.  KATTIMANI, RAJESH","MR. KATTIMANI, RAJESH",0,INFO,
+customers,PAN_NORMALIZED,PV202448,pan,buvpr6242x,BUVPR6242X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202457,customer_name,"NAIK,  IMRAN","NAIK, IMRAN",0,INFO,
+customers,NAME_NORMALIZED,PV202463,customer_name,"SMT.  BADIGER, SANGEETA","SMT. BADIGER, SANGEETA",0,INFO,
+customers,PAN_NORMALIZED,PV202463,pan,fkhps2405f,FKHPS2405F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV202496,pan,iiopd6521e,IIOPD6521E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30005845,customer_name,Channabasappa  Angadi ,Channabasappa Angadi,0,INFO,
+customers,NAME_NORMALIZED,PV202514,customer_name,"MULLA,  VIJAY","MULLA, VIJAY",0,INFO,
+customers,NAME_NORMALIZED,PV202538,customer_name,"SMT.  KAMMAR, AYESHA","SMT. KAMMAR, AYESHA",0,INFO,
+customers,PAN_NORMALIZED,PV202556,pan,uyxpv1559n,UYXPV1559N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV202589,pan,xnopd8446f,XNOPD8446F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202598,customer_name,"SMT.  JOSHI, SUSHMA","SMT. JOSHI, SUSHMA",0,INFO,
+customers,PAN_NORMALIZED,PV202604,pan,lfppj7178r,LFPPJ7178R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202613,customer_name,"MR.  GOWDA, IMRAN","MR. GOWDA, IMRAN",0,INFO,
+customers,PAN_NORMALIZED,PV202613,pan,uotpp5554y,UOTPP5554Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV202619,pan,vtjpw9930n,VTJPW9930N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202643,customer_name,"MR.  SHETTY, DEEPAK","MR. SHETTY, DEEPAK",0,INFO,
+customers,PAN_NORMALIZED,PV202643,pan,PVXPE 8603 C,PVXPE8603C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202667,customer_name,"MR.  HUBLIKAR, MANJUNATH","MR. HUBLIKAR, MANJUNATH",0,INFO,
+customers,PAN_NORMALIZED,PV202685,pan,fdlpp1192i,FDLPP1192I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV202703,pan,juhpe6692t,JUHPE6692T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202730,customer_name,"MR.  PAWAR, HARISH","MR. PAWAR, HARISH",0,INFO,
+customers,NAME_NORMALIZED,PV202739,customer_name,"MR.  D'SOUZA, BASAVARAJ.","MR. D'SOUZA, BASAVARAJ.",0,INFO,
+customers,NAME_NORMALIZED,PV202742,customer_name,"MR.  KULKARNI, DEEPAK","MR. KULKARNI, DEEPAK",0,INFO,
+customers,PAN_NORMALIZED,PV202754,pan,lbwpx4681w,LBWPX4681W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV202772,pan,txhpb2023x,TXHPB2023X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202775,customer_name,"SMT.  SAVADI, KAVITA","SMT. SAVADI, KAVITA",0,INFO,
+customers,NAME_NORMALIZED,PV202778,customer_name,"MR.  MULLA, SHARANAPPA","MR. MULLA, SHARANAPPA",0,INFO,
+customers,NAME_NORMALIZED,PV202814,customer_name,"SHETTY,  SUNIL","SHETTY, SUNIL",0,INFO,
+customers,PAN_NORMALIZED,PV202823,pan,vpzpa2259f,VPZPA2259F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202841,customer_name,"MENASINKAI,  ROOPA","MENASINKAI, ROOPA",0,INFO,
+customers,NAME_NORMALIZED,PV202850,customer_name,"MULLA,  SHRIKANT","MULLA, SHRIKANT",0,INFO,
+customers,NAME_NORMALIZED,PV202853,customer_name,"MR.  SANKESHWAR, VEERESH","MR. SANKESHWAR, VEERESH",0,INFO,
+customers,NAME_NORMALIZED,PV202889,customer_name,"MR.  MADAR, SHARANAPPA","MR. MADAR, SHARANAPPA",0,INFO,
+customers,PAN_NORMALIZED,PV202892,pan,xzppt1828u,XZPPT1828U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202895,customer_name,"PATIL,  SACHIN","PATIL, SACHIN",0,INFO,
+customers,PAN_NORMALIZED,PV202937,pan,ptbpo7089x,PTBPO7089X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV202949,customer_name,"SMT.  HOSAMANI, ANITA","SMT. HOSAMANI, ANITA",0,INFO,
+customers,NAME_NORMALIZED,PV202955,customer_name,"MR.  MADAR, IMRAN","MR. MADAR, IMRAN",0,INFO,
+customers,PAN_NORMALIZED,PV203000,pan,UWPPL 7439 V,UWPPL7439V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV203018,pan,aczpt8086x,ACZPT8086X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203027,customer_name,"MR.  FERNANDES, SHARANAPPA","MR. FERNANDES, SHARANAPPA",0,INFO,
+customers,NAME_NORMALIZED,MC30007126,customer_name,Basavaraj  Rao ,Basavaraj Rao,0,INFO,
+customers,PAN_NORMALIZED,PV203057,pan,DTTPL 2306 R,DTTPL2306R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV203075,pan,fgwpk5119e,FGWPK5119E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203087,customer_name,"MR.  PUJARI, IRFAN.","MR. PUJARI, IRFAN.",0,INFO,
+customers,NAME_NORMALIZED,PV203096,customer_name,"GUDI,  IRFAN","GUDI, IRFAN",0,INFO,
+customers,PAN_NORMALIZED,PV203108,pan,zqtpv1885c,ZQTPV1885C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203132,customer_name,"MR.  KADAM, ARUN","MR. KADAM, ARUN",0,INFO,
+customers,PAN_NORMALIZED,PV203171,pan,NINPN 9773 I,NINPN9773I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV203177,pan,kazpk9234r,KAZPK9234R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203249,customer_name,"RAO,  JOSEPH","RAO, JOSEPH",0,INFO,
+customers,PAN_NORMALIZED,PV203249,pan,NFNPJ 7042 N,NFNPJ7042N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30007679,customer_name,Mallikarjun  Madar ,Mallikarjun Madar,0,INFO,
+customers,NAME_NORMALIZED,PV203312,customer_name,"KOTAGI,  RAVI","KOTAGI, RAVI",0,INFO,
+customers,NAME_NORMALIZED,PV203345,customer_name,"NADAF,  BASAVARAJ","NADAF, BASAVARAJ",0,INFO,
+customers,NAME_NORMALIZED,PV203363,customer_name,"MR.  ULLAGADDI, SHARANAPPA.","MR. ULLAGADDI, SHARANAPPA.",0,INFO,
+customers,PAN_NORMALIZED,PV203363,pan,IPZPZ 2044 C,IPZPZ2044C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203375,customer_name,"MR.  JADHAV, CHANNABASAPPA","MR. JADHAV, CHANNABASAPPA",0,INFO,
+customers,NAME_NORMALIZED,PV203381,customer_name,"MR.  SHETTY, VIJAY","MR. SHETTY, VIJAY",0,INFO,
+customers,NAME_NORMALIZED,PV203417,customer_name,"SMT.  KULKARNI, SUSHMA","SMT. KULKARNI, SUSHMA",0,INFO,
+customers,PAN_NORMALIZED,PV203417,pan,QTSPU 3762 Z,QTSPU3762Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV203423,pan,qkcpm9816k,QKCPM9816K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203438,customer_name,"SMT.  SHIROL, JYOTI.","SMT. SHIROL, JYOTI.",0,INFO,
+customers,PAN_NORMALIZED,PV203441,pan,zzupz7585g,ZZUPZ7585G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV203459,pan,mmupv3389p,MMUPV3389P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203462,customer_name,"KATTIMANI,  VINAYAK","KATTIMANI, VINAYAK",0,INFO,
+customers,PAN_NORMALIZED,PV203465,pan,vmdpx3349v,VMDPX3349V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203498,customer_name,"BIRADAR,  ASHOK","BIRADAR, ASHOK",0,INFO,
+customers,PAN_NORMALIZED,PV203498,pan,iaupo2435j,IAUPO2435J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203504,customer_name,"D'SOUZA,  PRADEEP","D'SOUZA, PRADEEP",0,INFO,
+customers,PAN_NORMALIZED,PV203504,pan,XQUPQ 1015 W,XQUPQ1015W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV203510,pan,mrepb8109z,MREPB8109Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV203519,pan,wiapl9972m,WIAPL9972M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30008337,customer_name,Gururaj  Kulkarni ,Gururaj Kulkarni,0,INFO,
+customers,PAN_NORMALIZED,PV203621,pan,QWWPX 9940 U,QWWPX9940U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30008470,customer_name,Mallikarjun  Talwar ,Mallikarjun Talwar,0,INFO,
+customers,NAME_NORMALIZED,PV203639,customer_name,"MR.  BADIGER, ANIL","MR. BADIGER, ANIL",0,INFO,
+customers,NAME_NORMALIZED,PV203648,customer_name,"MR.  KOTAGI, PRASHANT","MR. KOTAGI, PRASHANT",0,INFO,
+customers,PAN_NORMALIZED,PV203654,pan,frcpl8584p,FRCPL8584P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30008708,customer_name,Mahesh  Hiremath ,Mahesh Hiremath,0,INFO,
+customers,PAN_NORMALIZED,PV203735,pan,thbpd1457h,THBPD1457H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203792,customer_name,"SMT.  FERNANDES, ROOPA","SMT. FERNANDES, ROOPA",0,INFO,
+customers,PAN_NORMALIZED,PV203807,pan,yhqpa4894e,YHQPA4894E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203828,customer_name,"RAO,  SHOBHA","RAO, SHOBHA",0,INFO,
+customers,PAN_NORMALIZED,PV203837,pan,YQXPZ 8653 T,YQXPZ8653T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203867,customer_name,"SMT.  ULLAGADDI, JYOTI","SMT. ULLAGADDI, JYOTI",0,INFO,
+customers,PAN_NORMALIZED,PV203870,pan,GCRPE 4106 L,GCRPE4106L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV203900,pan,rsxph9772h,RSXPH9772H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203933,customer_name,"MR.  HUDED, HARISH","MR. HUDED, HARISH",0,INFO,
+customers,PAN_NORMALIZED,PV203933,pan,oaypb4998m,OAYPB4998M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV203960,pan,EVYPV 7042 Q,EVYPV7042Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV203981,customer_name,"MR.  BADIGER, VIJAY","MR. BADIGER, VIJAY",0,INFO,
+customers,NAME_NORMALIZED,PV204026,customer_name,"MR.  PAWAR, NAGARAJ","MR. PAWAR, NAGARAJ",0,INFO,
+customers,NAME_NORMALIZED,PV204053,customer_name,"MR.  KADAM, VIJAY","MR. KADAM, VIJAY",0,INFO,
+customers,PAN_NORMALIZED,PV204053,pan,noqpv9711r,NOQPV9711R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204104,pan,txepk2376g,TXEPK2376G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204149,pan,ksxpe4441d,KSXPE4441D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204176,pan,NYQPS 7228 M,NYQPS7228M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204203,pan,oubpc3979h,OUBPC3979H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV204209,customer_name,"MR.  SANKESHWAR, SIDDAPPA","MR. SANKESHWAR, SIDDAPPA",0,INFO,
+customers,NAME_NORMALIZED,PV204212,customer_name,"MR.  MATHAD, BASAVARAJ","MR. MATHAD, BASAVARAJ",0,INFO,
+customers,PAN_NORMALIZED,PV204218,pan,jhype6557l,JHYPE6557L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV204221,customer_name,"MR.  BADIGER, VIJAY","MR. BADIGER, VIJAY",0,INFO,
+customers,NAME_NORMALIZED,MC30009926,customer_name,Girish  Hublikar ,Girish Hublikar,0,INFO,
+customers,PAN_NORMALIZED,PV204257,pan,qampb5606a,QAMPB5606A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204266,pan,krqpp8529f,KRQPP8529F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV204275,customer_name,"SMT.  BELAGALI, SUNITA","SMT. BELAGALI, SUNITA",0,INFO,
+customers,PAN_NORMALIZED,PV204320,pan,vndpi4870a,VNDPI4870A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204338,pan,dffpi5577u,DFFPI5577U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV204359,customer_name,"HUDED,  SHARANAPPA.","HUDED, SHARANAPPA.",0,INFO,
+customers,PAN_NORMALIZED,PV204359,pan,PCIPK 1416 Z,PCIPK1416Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV204371,customer_name,"SMT.  MADAR, SUSHMA.","SMT. MADAR, SUSHMA.",0,INFO,
+customers,NAME_NORMALIZED,MC30010248,customer_name,Basavaraj  Yaragatti ,Basavaraj Yaragatti,0,INFO,
+customers,NAME_NORMALIZED,PV204413,customer_name,"MR.  MENASINKAI, UMESH","MR. MENASINKAI, UMESH",0,INFO,
+customers,PAN_NORMALIZED,PV204419,pan,mcwcg1089h,MCWCG1089H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204425,pan,sxvpe5784k,SXVPE5784K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV204428,customer_name,"MR.  PUJARI, UMESH.","MR. PUJARI, UMESH.",0,INFO,
+customers,PAN_NORMALIZED,PV204431,pan,CWWPY 1383 U,CWWPY1383U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204458,pan,llrpa9859p,LLRPA9859P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30010458,customer_name,Shrikant  Rao ,Shrikant Rao,0,INFO,
+customers,NAME_NORMALIZED,MC30010493,customer_name,Rajesh  Bagewadi ,Rajesh Bagewadi,0,INFO,
+customers,PAN_NORMALIZED,PV204500,pan,elxpx2452f,ELXPX2452F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204518,pan,igfpm6554s,IGFPM6554S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204539,pan,SQDPM 9150 D,SQDPM9150D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV204551,customer_name,"HUBLIKAR,  VINAYAK","HUBLIKAR, VINAYAK",0,INFO,
+customers,PAN_NORMALIZED,PV204551,pan,BODPC 3648 X,BODPC3648X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204578,pan,pispy9887d,PISPY9887D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204581,pan,nvlpe3167f,NVLPE3167F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204608,pan,ybqpq7715l,YBQPQ7715L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30010815,customer_name,Roopa  Rao ,Roopa Rao,0,INFO,
+customers,PAN_NORMALIZED,PV204644,pan,emfpa8681m,EMFPA8681M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV204704,customer_name,"SMT.  RAO, KAVERI","SMT. RAO, KAVERI",0,INFO,
+customers,PAN_NORMALIZED,PV204716,pan,jlaph2393f,JLAPH2393F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204722,pan,gpkpy7487t,GPKPY7487T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204764,pan,PSQPY 9941 U,PSQPY9941U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204779,pan,qbhpq5458o,QBHPQ5458O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV204785,customer_name,"KOTAGI,  LAKSHMI","KOTAGI, LAKSHMI",0,INFO,
+customers,PAN_NORMALIZED,PV204785,pan,npupg8148i,NPUPG8148I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204788,pan,yqqpy9750k,YQQPY9750K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30011235,customer_name,Vidya  Pujari ,Vidya Pujari,0,INFO,
+customers,NAME_NORMALIZED,PV204827,customer_name,"JOSHI,  GEETA","JOSHI, GEETA",0,INFO,
+customers,NAME_NORMALIZED,PV204863,customer_name,"KADAM,  VEERESH","KADAM, VEERESH",0,INFO,
+customers,NAME_NORMALIZED,MC30011361,customer_name,Pradeep  Hegde ,Pradeep Hegde,0,INFO,
+customers,PAN_NORMALIZED,PV204881,pan,iqmpt6710d,IQMPT6710D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204908,pan,jtzpo4189c,JTZPO4189C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV204911,customer_name,"NAYAK,  NAVEEN.","NAYAK, NAVEEN.",0,INFO,
+customers,PAN_NORMALIZED,PV204911,pan,sskpg2594t,SSKPG2594T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204920,pan,hrapr9914x,HRAPR9914X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV204983,customer_name,"MR.  HUDED, MOHAMMED","MR. HUDED, MOHAMMED",0,INFO,
+customers,PAN_NORMALIZED,PV204983,pan,ngypa1365o,NGYPA1365O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV204995,pan,VNYPO 1086 F,VNYPO1086F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205028,pan,lmrpa9988c,LMRPA9988C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205031,pan,OMYPQ 5215 X,OMYPQ5215X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV205037,customer_name,"MR.  RAO, HANUMANT","MR. RAO, HANUMANT",0,INFO,
+customers,NAME_NORMALIZED,PV205052,customer_name,"MULLA,  MAHESH","MULLA, MAHESH",0,INFO,
+customers,PAN_NORMALIZED,PV205052,pan,etepq8897a,ETEPQ8897A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205094,pan,jyspl6106q,JYSPL6106Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205109,pan,utppp6562s,UTPPP6562S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205139,pan,vgzpw8585i,VGZPW8585I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV205193,customer_name,"MR.  BAGEWADI, GIRISH","MR. BAGEWADI, GIRISH",0,INFO,
+customers,NAME_NORMALIZED,MC30012187,customer_name,Rekha  Gudi ,Rekha Gudi,0,INFO,
+customers,NAME_NORMALIZED,PV205241,customer_name,"MR.  MULLA, HARISH","MR. MULLA, HARISH",0,INFO,
+customers,NAME_NORMALIZED,MC30012299,customer_name,Sunita  Lamani ,Sunita Lamani,0,INFO,
+customers,NAME_NORMALIZED,PV205340,customer_name,"MR.  ULLAGADDI, MOHAMMED","MR. ULLAGADDI, MOHAMMED",0,INFO,
+customers,PAN_NORMALIZED,PV205340,pan,elzpe2477c,ELZPE2477C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV205343,customer_name,"BADIGER,  PRASHANT","BADIGER, PRASHANT",0,INFO,
+customers,PAN_NORMALIZED,PV205343,pan,LHPPO 6848 F,LHPPO6848F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205349,pan,bzxpa4618r,BZXPA4618R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205358,pan,yfcpw4249y,YFCPW4249Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205439,pan,EGZPY 7190 K,EGZPY7190K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV205457,customer_name,"MR.  YARAGATTI, SIDDAPPA","MR. YARAGATTI, SIDDAPPA",0,INFO,
+customers,PAN_NORMALIZED,PV205457,pan,cappi1340i,CAPPI1340I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205466,pan,ZMWPW 1430 V,ZMWPW1430V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV205565,customer_name,"HUDED,  DEEPAK","HUDED, DEEPAK",0,INFO,
+customers,NAME_NORMALIZED,PV205571,customer_name,"MR.  MENASINKAI, NAVEEN","MR. MENASINKAI, NAVEEN",0,INFO,
+customers,PAN_NORMALIZED,PV205592,pan,nwapp9786n,NWAPP9786N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV205616,customer_name,"MR.  SHIROL, HARISH.","MR. SHIROL, HARISH.",0,INFO,
+customers,PAN_NORMALIZED,PV205616,pan,uvqpu8103i,UVQPU8103I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205625,pan,ASKPF 8420 U,ASKPF8420U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV205658,customer_name,"MR.  GUDI, MOHAMMED","MR. GUDI, MOHAMMED",0,INFO,
+customers,NAME_NORMALIZED,PV205670,customer_name,"MR.  LAMANI, NAGARAJ","MR. LAMANI, NAGARAJ",0,INFO,
+customers,NAME_NORMALIZED,PV205688,customer_name,"MR.  PATIL, ANAND","MR. PATIL, ANAND",0,INFO,
+customers,PAN_NORMALIZED,PV205688,pan,alnpd1615o,ALNPD1615O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205736,pan,OHTPQ 4919 J,OHTPQ4919J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205772,pan,XVGPW 3727 Y,XVGPW3727Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205775,pan,qtlpm5062a,QTLPM5062A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205781,pan,JUPPM 3070 K,JUPPM3070K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV205787,customer_name,"BAGEWADI,  PRASHANT","BAGEWADI, PRASHANT",0,INFO,
+customers,PAN_NORMALIZED,PV205787,pan,rdcpa1072p,RDCPA1072P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV205805,pan,mbbpd8021m,MBBPD8021M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV205895,customer_name,"KADAM,  IMRAN","KADAM, IMRAN",0,INFO,
+customers,NAME_NORMALIZED,PV205928,customer_name,"BAGEWADI,  SHIVANAND","BAGEWADI, SHIVANAND",0,INFO,
+customers,PAN_NORMALIZED,PV205934,pan,rfrpw9904v,RFRPW9904V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30014000,customer_name,Suresh  Nadaf ,Suresh Nadaf,0,INFO,
+customers,PAN_NORMALIZED,PV206033,pan,gjspc2140n,GJSPC2140N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206063,pan,tldpy1861l,TLDPY1861L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206102,pan,nnjpz9911d,NNJPZ9911D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206117,pan,hbape7369j,HBAPE7369J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206141,pan,JPMPV 1206 A,JPMPV1206A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206150,pan,bwipn1809a,BWIPN1809A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV206165,customer_name,"GOWDA,  SURESH","GOWDA, SURESH",0,INFO,
+customers,PAN_NORMALIZED,PV206165,pan,kjwpv4223y,KJWPV4223Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206192,pan,zcjpi2122a,ZCJPI2122A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206204,pan,lsipl4983a,LSIPL4983A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206210,pan,YXUPL 4161 P,YXUPL4161P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV206219,customer_name,"SMT.  YARAGATTI, SHABANA","SMT. YARAGATTI, SHABANA",0,INFO,
+customers,NAME_NORMALIZED,PV206228,customer_name,"MR.  GUDI, PRASHANT","MR. GUDI, PRASHANT",0,INFO,
+customers,NAME_NORMALIZED,PV206231,customer_name,"SMT.  YARAGATTI, ANITA","SMT. YARAGATTI, ANITA",0,INFO,
+customers,NAME_NORMALIZED,PV206300,customer_name,"MADAR,  HARISH","MADAR, HARISH",0,INFO,
+customers,PAN_NORMALIZED,PV206300,pan,EDAPZ 2814 I,EDAPZ2814I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV206309,customer_name,"MR.  SAVADI, BASAVARAJ","MR. SAVADI, BASAVARAJ",0,INFO,
+customers,PAN_NORMALIZED,PV206327,pan,DBRPO 7422 Y,DBRPO7422Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV206381,customer_name,"JADHAV,  SURESH","JADHAV, SURESH",0,INFO,
+customers,PAN_NORMALIZED,PV206381,pan,JIGPO 8570 G,JIGPO8570G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206390,pan,QTXPQ 2225 X,QTXPQ2225X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206396,pan,SWEPC 9179 L,SWEPC9179L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206408,pan,fsjpw8484u,FSJPW8484U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206417,pan,ecupm7371n,ECUPM7371N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206429,pan,bgrpe9301s,BGRPE9301S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206447,pan,jkspp2086z,JKSPP2086Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206450,pan,LMAPU 4302 A,LMAPU4302A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV206465,customer_name,"NAYAK,  SHRIKANT","NAYAK, SHRIKANT",0,INFO,
+customers,NAME_NORMALIZED,PV206495,customer_name,"SMT.  BIRADAR, SHABANA","SMT. BIRADAR, SHABANA",0,INFO,
+customers,PAN_NORMALIZED,PV206507,pan,dtnpm1750d,DTNPM1750D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV206531,customer_name,"KOTAGI,  DEEPA","KOTAGI, DEEPA",0,INFO,
+customers,NAME_NORMALIZED,MC30015267,customer_name,Shobha  Angadi ,Shobha Angadi,0,INFO,
+customers,NAME_NORMALIZED,PV206555,customer_name,"MR.  KAMBLE, CHANNABASAPPA","MR. KAMBLE, CHANNABASAPPA",0,INFO,
+customers,PAN_NORMALIZED,PV206597,pan,UJPPO 8691 J,UJPPO8691J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV206600,customer_name,"MR.  BIRADAR, RAVI","MR. BIRADAR, RAVI",0,INFO,
+customers,PAN_NORMALIZED,PV206600,pan,cufpv6765m,CUFPV6765M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206651,pan,zlhpx7431b,ZLHPX7431B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV206687,customer_name,"MR.  BIRADAR, GIRISH","MR. BIRADAR, GIRISH",0,INFO,
+customers,NAME_NORMALIZED,PV206708,customer_name,"MR.  SHETTY, SACHIN","MR. SHETTY, SACHIN",0,INFO,
+customers,PAN_NORMALIZED,PV206708,pan,YNOPP 3756 P,YNOPP3756P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV206750,customer_name,"SMT.  PUJARI, SAVITRI","SMT. PUJARI, SAVITRI",0,INFO,
+customers,PAN_NORMALIZED,PV206750,pan,nprpu8914w,NPRPU8914W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV206777,customer_name,"MR.  D'SOUZA, SACHIN.","MR. D'SOUZA, SACHIN.",0,INFO,
+customers,NAME_NORMALIZED,PV206798,customer_name,"SMT.  HIREMATH, LAKSHMI.","SMT. HIREMATH, LAKSHMI.",0,INFO,
+customers,NAME_NORMALIZED,PV206822,customer_name,"SMT.  MULLA, VIDYA","SMT. MULLA, VIDYA",0,INFO,
+customers,PAN_NORMALIZED,PV206825,pan,rgepl4607x,RGEPL4607X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV206828,customer_name,"MR.  BAGEWADI, SIDDAPPA","MR. BAGEWADI, SIDDAPPA",0,INFO,
+customers,PAN_NORMALIZED,PV206828,pan,lzgpn2769m,LZGPN2769M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206831,pan,nnvpe7451g,NNVPE7451G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206837,pan,OWBPM 4449 V,OWBPM4449V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206891,pan,vgept6109p,VGEPT6109P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206903,pan,fpbpy3608h,FPBPY3608H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV206906,customer_name,"MR.  SHAIKH, DEEPAK","MR. SHAIKH, DEEPAK",0,INFO,
+customers,PAN_NORMALIZED,PV206906,pan,llbpu4661h,LLBPU4661H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206939,pan,KGNPA 3306 W,KGNPA3306W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206945,pan,gqlpj8352j,GQLPJ8352J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206963,pan,BHAPZ 4567 P,BHAPZ4567P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206975,pan,pctpd8363y,PCTPD8363Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV206987,pan,QLXPM 1539 B,QLXPM1539B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV207020,pan,lszpf8031i,LSZPF8031I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207038,customer_name,"KAMBLE,  SUNIL","KAMBLE, SUNIL",0,INFO,
+customers,PAN_NORMALIZED,PV207038,pan,smgpk9407m,SMGPK9407M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207068,customer_name,"MR.  GOWDA, IRFAN","MR. GOWDA, IRFAN",0,INFO,
+customers,PAN_NORMALIZED,PV207083,pan,QOAPP 2221 I,QOAPP2221I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207089,customer_name,"MR.  HIREMATH, KIRAN","MR. HIREMATH, KIRAN",0,INFO,
+customers,NAME_NORMALIZED,PV207101,customer_name,"MATHAD,  LAKSHMI","MATHAD, LAKSHMI",0,INFO,
+customers,PAN_NORMALIZED,PV207101,pan,IKOPM 3998 H,IKOPM3998H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV207104,pan,ZBKPG 9964 X,ZBKPG9964X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV207176,pan,iicpj4034q,IICPJ4034Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207185,customer_name,"MR.  KAMMAR, SHRIKANT","MR. KAMMAR, SHRIKANT",0,INFO,
+customers,NAME_NORMALIZED,MC30016807,customer_name,Nagaraj  Kulkarni ,Nagaraj Kulkarni,0,INFO,
+customers,NAME_NORMALIZED,PV207227,customer_name,"MR.  ANGADI, HANUMANT","MR. ANGADI, HANUMANT",0,INFO,
+customers,PAN_NORMALIZED,PV207227,pan,JEUPI 8522 U,JEUPI8522U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207236,customer_name,"KOTAGI,  ARUN","KOTAGI, ARUN",0,INFO,
+customers,NAME_NORMALIZED,PV207245,customer_name,"KOTAGI,  VINAYAK","KOTAGI, VINAYAK",0,INFO,
+customers,PAN_NORMALIZED,PV207260,pan,kbcpd4039r,KBCPD4039R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207275,customer_name,"MR.  HOSAMANI, SHRIKANT","MR. HOSAMANI, SHRIKANT",0,INFO,
+customers,PAN_NORMALIZED,PV207287,pan,FYLPG 2365 Z,FYLPG2365Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207323,customer_name,"MR.  CHAVAN, RAMESH","MR. CHAVAN, RAMESH",0,INFO,
+customers,NAME_NORMALIZED,MC30017143,customer_name,Deepa  Hosamani ,Deepa Hosamani,0,INFO,
+customers,PAN_NORMALIZED,PV207371,pan,OAVPG 1026 N,OAVPG1026N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207386,customer_name,"MR.  TALWAR, DEEPAK","MR. TALWAR, DEEPAK",0,INFO,
+customers,NAME_NORMALIZED,PV207413,customer_name,"SMT.  D'SOUZA, SHABANA","SMT. D'SOUZA, SHABANA",0,INFO,
+customers,NAME_NORMALIZED,PV207419,customer_name,"GUDI,  SHIVANAND","GUDI, SHIVANAND",0,INFO,
+customers,NAME_NORMALIZED,PV207422,customer_name,"D'SOUZA,  RAVI","D'SOUZA, RAVI",0,INFO,
+customers,PAN_NORMALIZED,PV207422,pan,xympd8115w,XYMPD8115W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV207428,pan,IKCPZ 4158 P,IKCPZ4158P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV207434,pan,DMGPM 4432 R,DMGPM4432R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207437,customer_name,"BHAT,  BHARATI.","BHAT, BHARATI.",0,INFO,
+customers,PAN_NORMALIZED,PV207455,pan,enlpk8884z,ENLPK8884Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV207473,pan,mdjpk7398k,MDJPK7398K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207506,customer_name,"LAMANI,  GURURAJ","LAMANI, GURURAJ",0,INFO,
+customers,PAN_NORMALIZED,PV207527,pan,IOCPE 5044 V,IOCPE5044V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207542,customer_name,"SMT.  JADHAV, SHILPA","SMT. JADHAV, SHILPA",0,INFO,
+customers,NAME_NORMALIZED,PV207572,customer_name,"MR.  SANKESHWAR, MALLIKARJUN","MR. SANKESHWAR, MALLIKARJUN",0,INFO,
+customers,PAN_NORMALIZED,PV207572,pan,EDSPB 7497 N,EDSPB7497N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207629,customer_name,"SAVADI,  RENUKA","SAVADI, RENUKA",0,INFO,
+customers,PAN_NORMALIZED,PV207656,pan,xnspc4967t,XNSPC4967T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207692,customer_name,"MR.  MATHAD, ANIL","MR. MATHAD, ANIL",0,INFO,
+customers,PAN_NORMALIZED,PV207692,pan,XHBPA 7659 L,XHBPA7659L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV207743,pan,voppk3505k,VOPPK3505K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV207767,pan,mgjpq6341l,MGJPQ6341L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV207770,pan,zzupe1438x,ZZUPE1438X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207815,customer_name,"FERNANDES,  RAMESH","FERNANDES, RAMESH",0,INFO,
+customers,NAME_NORMALIZED,PV207848,customer_name,"MR.  HUDED, SACHIN","MR. HUDED, SACHIN",0,INFO,
+customers,PAN_NORMALIZED,PV207848,pan,vfopn3685i,VFOPN3685I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207869,customer_name,"SMT.  KAMBLE, SUNITA.","SMT. KAMBLE, SUNITA.",0,INFO,
+customers,PAN_NORMALIZED,PV207896,pan,jhtpk7960z,JHTPK7960Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207908,customer_name,"HIREMATH,  PARVATI","HIREMATH, PARVATI",0,INFO,
+customers,PAN_NORMALIZED,PV207914,pan,ouwpr1305u,OUWPR1305U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV207965,pan,xhxpa2151c,XHXPA2151C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV207998,customer_name,"MR.  NAIK, HANUMANT.","MR. NAIK, HANUMANT.",0,INFO,
+customers,PAN_NORMALIZED,PV208007,pan,dpkpp1637p,DPKPP1637P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208019,pan,zjypl2039x,ZJYPL2039X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208037,pan,TNCPO 1249 Q,TNCPO1249Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208049,customer_name,"MR.  TALWAR, RAVI","MR. TALWAR, RAVI",0,INFO,
+customers,NAME_NORMALIZED,PV208064,customer_name,"LAMANI,  SURESH","LAMANI, SURESH",0,INFO,
+customers,PAN_NORMALIZED,PV208073,pan,YZCPH 7429 H,YZCPH7429H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208094,pan,omxpv3069s,OMXPV3069S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208100,customer_name,"MR.  MADAR, NAGARAJ","MR. MADAR, NAGARAJ",0,INFO,
+customers,PAN_NORMALIZED,PV208100,pan,KOOPC 7716 I,KOOPC7716I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208115,pan,knnpt3875r,KNNPT3875R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208151,customer_name,"SMT.  MATHAD, NANDINI","SMT. MATHAD, NANDINI",0,INFO,
+customers,PAN_NORMALIZED,PV208157,pan,rcxpu4577e,RCXPU4577E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30019117,customer_name,Veeresh  Chavan ,Veeresh Chavan,0,INFO,
+customers,NAME_NORMALIZED,PV208196,customer_name,"KATTIMANI,  NAGARAJ","KATTIMANI, NAGARAJ",0,INFO,
+customers,NAME_NORMALIZED,PV208205,customer_name,"BADIGER,  MANJUNATH","BADIGER, MANJUNATH",0,INFO,
+customers,NAME_NORMALIZED,PV208211,customer_name,"MR.  NAIK, GIRISH","MR. NAIK, GIRISH",0,INFO,
+customers,PAN_NORMALIZED,PV208211,pan,uwppb4121p,UWPPB4121P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208214,pan,uzopp6173y,UZOPP6173Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208238,customer_name,"SMT.  HOSAMANI, PARVATI.","SMT. HOSAMANI, PARVATI.",0,INFO,
+customers,PAN_NORMALIZED,PV208241,pan,rgkpo7709e,RGKPO7709E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208256,customer_name,"SMT.  PUJARI, GEETA","SMT. PUJARI, GEETA",0,INFO,
+customers,PAN_NORMALIZED,PV208256,pan,rgapl5465a,RGAPL5465A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208277,customer_name,"SMT.  YARAGATTI, ASHA.","SMT. YARAGATTI, ASHA.",0,INFO,
+customers,PAN_NORMALIZED,PV208304,pan,VZYPJ 8908 J,VZYPJ8908J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30019390,customer_name,Rekha  Kadam ,Rekha Kadam,0,INFO,
+customers,PAN_NORMALIZED,PV208322,pan,ZSJPI 2673 X,ZSJPI2673X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30019565,customer_name,Deepak  Shaikh ,Deepak Shaikh,0,INFO,
+customers,PAN_NORMALIZED,PV208394,pan,lsppv2789s,LSPPV2789S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208406,customer_name,"SMT.  HUBLIKAR, SANGEETA","SMT. HUBLIKAR, SANGEETA",0,INFO,
+customers,PAN_NORMALIZED,PV208406,pan,XAHPN 3023 U,XAHPN3023U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208412,pan,irlpw9359k,IRLPW9359K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30019747,customer_name,Shabana  Biradar ,Shabana Biradar,0,INFO,
+customers,PAN_NORMALIZED,PV208487,pan,iwgps5570z,IWGPS5570Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208502,customer_name,"BELAGALI,  NAVEEN","BELAGALI, NAVEEN",0,INFO,
+customers,NAME_NORMALIZED,MC30019971,customer_name,Vinayak  Hublikar ,Vinayak Hublikar,0,INFO,
+customers,PAN_NORMALIZED,PV208565,pan,EYBPN 9347 O,EYBPN9347O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208568,pan,vntpm2926h,VNTPM2926H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208592,customer_name,"SMT.  CHAVAN, JYOTI","SMT. CHAVAN, JYOTI",0,INFO,
+customers,PAN_NORMALIZED,PV208595,pan,gaxpx9867i,GAXPX9867I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208616,pan,OIXPJ 7579 U,OIXPJ7579U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208634,customer_name,"ULLAGADDI,  SUDHA","ULLAGADDI, SUDHA",0,INFO,
+customers,PAN_NORMALIZED,PV208655,pan,HZKPY 4000 N,HZKPY4000N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208691,customer_name,"SHETTY,  CHANNABASAPPA","SHETTY, CHANNABASAPPA",0,INFO,
+customers,PAN_NORMALIZED,PV208691,pan,qdipx1389d,QDIPX1389D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208709,customer_name,"MR.  SHIROL, VEERESH","MR. SHIROL, VEERESH",0,INFO,
+customers,PAN_NORMALIZED,PV208751,pan,jvbpx7753k,JVBPX7753K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208766,pan,dzfpq9697i,DZFPQ9697I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30020468,customer_name,Vinayak  Madar ,Vinayak Madar,0,INFO,
+customers,PAN_NORMALIZED,PV208778,pan,DXXPG 2340 B,DXXPG2340B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208802,pan,RIGPB 3468 Y,RIGPB3468Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208853,pan,mrepy4277f,MREPY4277F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208871,customer_name,"MR.  SANKESHWAR, HANUMANT","MR. SANKESHWAR, HANUMANT",0,INFO,
+customers,NAME_NORMALIZED,PV208874,customer_name,"MR.  MATHAD, MALLIKARJUN.","MR. MATHAD, MALLIKARJUN.",0,INFO,
+customers,PAN_NORMALIZED,PV208880,pan,smuci2159h,SMUCI2159H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208907,pan,xlkpx8117n,XLKPX8117N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208913,pan,XESPE 4752 V,XESPE4752V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208922,pan,mrrpx2465x,MRRPX2465X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208934,pan,wpmpf7658y,WPMPF7658Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV208949,pan,JVGPK 4318 Q,JVGPK4318Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV208955,customer_name,"CHAVAN,  KAVITA","CHAVAN, KAVITA",0,INFO,
+customers,PAN_NORMALIZED,PV208967,pan,gtapj3003x,GTAPJ3003X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209009,customer_name,"MR.  KAMBLE, RAGHAVENDRA","MR. KAMBLE, RAGHAVENDRA",0,INFO,
+customers,PAN_NORMALIZED,PV209021,pan,hqmpp9687z,HQMPP9687Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209054,pan,lkupv8266j,LKUPV8266J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209075,pan,ewgpd9222p,EWGPD9222P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209078,pan,tydpw5070n,TYDPW5070N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30021259,customer_name,Kaveri  Biradar ,Kaveri Biradar,0,INFO,
+customers,NAME_NORMALIZED,PV209117,customer_name,"HEGDE,  SUNITA","HEGDE, SUNITA",0,INFO,
+customers,NAME_NORMALIZED,PV209120,customer_name,"MR.  SHIROL, JOSEPH","MR. SHIROL, JOSEPH",0,INFO,
+customers,PAN_NORMALIZED,PV209123,pan,vmopg3624m,VMOPG3624M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209129,customer_name,"SMT.  CHAVAN, RENUKA.","SMT. CHAVAN, RENUKA.",0,INFO,
+customers,PAN_NORMALIZED,PV209129,pan,nnfpz9461b,NNFPZ9461B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209141,customer_name,"TALWAR,  SAVITRI","TALWAR, SAVITRI",0,INFO,
+customers,NAME_NORMALIZED,PV209156,customer_name,"FERNANDES,  RAMESH","FERNANDES, RAMESH",0,INFO,
+customers,NAME_NORMALIZED,MC30021392,customer_name,Kiran  Madar ,Kiran Madar,0,INFO,
+customers,NAME_NORMALIZED,PV209174,customer_name,"MADAR,  SUNIL","MADAR, SUNIL",0,INFO,
+customers,PAN_NORMALIZED,PV209174,pan,TNVPH 8658 Y,TNVPH8658Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209192,pan,CJRPX 1415 X,CJRPX1415X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209198,pan,cyipt6695x,CYIPT6695X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209228,pan,qxlpx9673q,QXLPX9673Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30021553,customer_name,Joseph  Desai ,Joseph Desai,0,INFO,
+customers,NAME_NORMALIZED,PV209243,customer_name,"MR.  SHAIKH, SUNIL","MR. SHAIKH, SUNIL",0,INFO,
+customers,PAN_NORMALIZED,PV209243,pan,fatpw5560n,FATPW5560N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209249,pan,KSHPS 3659 H,KSHPS3659H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209255,pan,yfcpe8504m,YFCPE8504M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209270,customer_name,"MR.  D'SOUZA, KIRAN","MR. D'SOUZA, KIRAN",0,INFO,
+customers,PAN_NORMALIZED,PV209276,pan,DOTPF 2532 W,DOTPF2532W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209285,pan,RTRPH 5221 V,RTRPH5221V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30021686,customer_name,Shrikant  Bagewadi ,Shrikant Bagewadi,0,INFO,
+customers,NAME_NORMALIZED,PV209309,customer_name,"SMT.  JOSHI, LAKSHMI","SMT. JOSHI, LAKSHMI",0,INFO,
+customers,PAN_NORMALIZED,PV209309,pan,jlepk1557x,JLEPK1557X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209318,pan,irbcz3960j,IRBCZ3960J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209327,customer_name,"SMT.  BADIGER, SHOBHA","SMT. BADIGER, SHOBHA",0,INFO,
+customers,PAN_NORMALIZED,PV209327,pan,ycypx9567g,YCYPX9567G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209330,pan,MLNPN 5766 V,MLNPN5766V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209336,pan,UHWPK 8117 S,UHWPK8117S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209345,pan,uaupd7332d,UAUPD7332D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209357,pan,IKEPI 3561 Z,IKEPI3561Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209417,customer_name,"MR.  BAGEWADI, IRFAN","MR. BAGEWADI, IRFAN",0,INFO,
+customers,PAN_NORMALIZED,PV209417,pan,BAXPU 7083 S,BAXPU7083S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209420,pan,bbwpj9646x,BBWPJ9646X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209441,customer_name,"DESAI,  UMESH","DESAI, UMESH",0,INFO,
+customers,PAN_NORMALIZED,PV209504,pan,rwepa4523k,RWEPA4523K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209507,pan,pkvpl8433i,PKVPL8433I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209516,customer_name,"MR.  BADIGER, HANUMANT.","MR. BADIGER, HANUMANT.",0,INFO,
+customers,PAN_NORMALIZED,PV209540,pan,zixpw5110f,ZIXPW5110F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209582,customer_name,"GUDI,  PARVATI","GUDI, PARVATI",0,INFO,
+customers,PAN_NORMALIZED,PV209639,pan,eowpq4733k,EOWPQ4733K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209642,pan,mkbpj9380z,MKBPJ9380Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209651,pan,LJJPO 4856 G,LJJPO4856G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209672,customer_name,"SHIROL,  SHARANAPPA","SHIROL, SHARANAPPA",0,INFO,
+customers,PAN_NORMALIZED,PV209678,pan,tyrpj2836p,TYRPJ2836P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209693,customer_name,"BIRADAR,  HARISH","BIRADAR, HARISH",0,INFO,
+customers,PAN_NORMALIZED,PV209699,pan,gqepq5087c,GQEPQ5087C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209705,pan,CCUPF 5602 X,CCUPF5602X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209717,pan,wydpj7140e,WYDPJ7140E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209732,customer_name,"MR.  HUBLIKAR, VIJAY","MR. HUBLIKAR, VIJAY",0,INFO,
+customers,NAME_NORMALIZED,PV209738,customer_name,"MR.  CHAVAN, ANAND","MR. CHAVAN, ANAND",0,INFO,
+customers,NAME_NORMALIZED,MC30022736,customer_name,Gururaj  Mulla ,Gururaj Mulla,0,INFO,
+customers,NAME_NORMALIZED,PV209801,customer_name,"KULKARNI,  GEETA","KULKARNI, GEETA",0,INFO,
+customers,PAN_NORMALIZED,PV209810,pan,MGAPP 1534 R,MGAPP1534R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209819,pan,ijspu9316j,IJSPU9316J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209822,customer_name,"MR.  SHIROL, SANTOSH","MR. SHIROL, SANTOSH",0,INFO,
+customers,PAN_NORMALIZED,PV209840,pan,HRLPP 9307 D,HRLPP9307D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209843,pan,EAYPS 5281 D,EAYPS5281D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209849,customer_name,"KOTAGI,  CHANNABASAPPA","KOTAGI, CHANNABASAPPA",0,INFO,
+customers,PAN_NORMALIZED,PV209849,pan,nddpy3169a,NDDPY3169A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209858,customer_name,"MR.  KAMBLE, GIRISH","MR. KAMBLE, GIRISH",0,INFO,
+customers,NAME_NORMALIZED,PV209873,customer_name,"NAIK,  SHIVANAND","NAIK, SHIVANAND",0,INFO,
+customers,PAN_NORMALIZED,PV209879,pan,kptpz3979v,KPTPZ3979V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV209888,pan,ymypz9826h,YMYPZ9826H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30023100,customer_name,Mahadevi  Mulla ,Mahadevi Mulla,0,INFO,
+customers,NAME_NORMALIZED,PV209921,customer_name,"SHIROL,  MARY","SHIROL, MARY",0,INFO,
+customers,PAN_NORMALIZED,PV209921,pan,hplpa1429v,HPLPA1429V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV209954,customer_name,"SMT.  D'SOUZA, NANDINI","SMT. D'SOUZA, NANDINI",0,INFO,
+customers,NAME_NORMALIZED,PV210026,customer_name,"MR.  BIRADAR, HANUMANT","MR. BIRADAR, HANUMANT",0,INFO,
+customers,PAN_NORMALIZED,PV210041,pan,xzhco3549r,XZHCO3549R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV210044,pan,muwpt4327b,MUWPT4327B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210056,customer_name,"PAWAR,  ROOPA","PAWAR, ROOPA",0,INFO,
+customers,PAN_NORMALIZED,PV210056,pan,zkypt1592f,ZKYPT1592F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210089,customer_name,"MR.  SAVADI, NAGARAJ","MR. SAVADI, NAGARAJ",0,INFO,
+customers,NAME_NORMALIZED,MC30023555,customer_name,Ravi  Fernandes ,Ravi Fernandes,0,INFO,
+customers,PAN_NORMALIZED,PV210104,pan,zaqpz9618k,ZAQPZ9618K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210122,customer_name,"SMT.  YARAGATTI, KAVERI","SMT. YARAGATTI, KAVERI",0,INFO,
+customers,PAN_NORMALIZED,PV210122,pan,exhph7362r,EXHPH7362R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210125,customer_name,"MR.  ULLAGADDI, SANTOSH","MR. ULLAGADDI, SANTOSH",0,INFO,
+customers,PAN_NORMALIZED,PV210125,pan,qbnpc9964d,QBNPC9964D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV210128,pan,ptypy6819b,PTYPY6819B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV210149,pan,lhepy7212k,LHEPY7212K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV210158,pan,ZREPH 5132 Z,ZREPH5132Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV210164,pan,ynupu7366t,YNUPU7366T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV210194,pan,ggzpx1051i,GGZPX1051I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210230,customer_name,"SMT.  SAVADI, SUDHA","SMT. SAVADI, SUDHA",0,INFO,
+customers,PAN_NORMALIZED,PV210248,pan,JFEPW 1925 H,JFEPW1925H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV210260,pan,yispy7725i,YISPY7725I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30023954,customer_name,Sunil  Biradar ,Sunil Biradar,0,INFO,
+customers,NAME_NORMALIZED,MC30023968,customer_name,Sushma  Desai ,Sushma Desai,0,INFO,
+customers,NAME_NORMALIZED,PV210326,customer_name,"BHAT,  MALLIKARJUN","BHAT, MALLIKARJUN",0,INFO,
+customers,NAME_NORMALIZED,PV210329,customer_name,"ANGADI,  BASAVARAJ","ANGADI, BASAVARAJ",0,INFO,
+customers,PAN_NORMALIZED,PV210329,pan,GGDPZ 2607 F,GGDPZ2607F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210365,customer_name,"SMT.  KAMMAR, PARVATI","SMT. KAMMAR, PARVATI",0,INFO,
+customers,PAN_NORMALIZED,PV210371,pan,znjps5349d,ZNJPS5349D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210377,customer_name,"SMT.  BHAT, AYESHA","SMT. BHAT, AYESHA",0,INFO,
+customers,NAME_NORMALIZED,PV210395,customer_name,"SMT.  HIREMATH, DEEPA","SMT. HIREMATH, DEEPA",0,INFO,
+customers,PAN_NORMALIZED,PV210407,pan,xjpph7182y,XJPPH7182Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210437,customer_name,"MR.  HEGDE, RAGHAVENDRA","MR. HEGDE, RAGHAVENDRA",0,INFO,
+customers,PAN_NORMALIZED,PV210437,pan,mzfpo9641y,MZFPO9641Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210527,customer_name,"MR.  CHAVAN, RAVI","MR. CHAVAN, RAVI",0,INFO,
+customers,PAN_NORMALIZED,PV210527,pan,IBLPV 7654 S,IBLPV7654S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210539,customer_name,"MR.  BAGEWADI, VINAYAK","MR. BAGEWADI, VINAYAK",0,INFO,
+customers,NAME_NORMALIZED,PV210548,customer_name,"SAVADI,  ANIL","SAVADI, ANIL",0,INFO,
+customers,PAN_NORMALIZED,PV210563,pan,WWJPE 7055 S,WWJPE7055S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV210590,pan,cyrpw6097y,CYRPW6097Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV210602,pan,KYJPM 9264 W,KYJPM9264W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210608,customer_name,"SMT.  MADAR, BHARATI","SMT. MADAR, BHARATI",0,INFO,
+customers,PAN_NORMALIZED,PV210608,pan,AEOPC 2208 H,AEOPC2208H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV210623,pan,stcpc5551r,STCPC5551R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30024927,customer_name,Savitri  Hosamani ,Savitri Hosamani,0,INFO,
+customers,PAN_NORMALIZED,PV210719,pan,jckpk9176z,JCKPK9176Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30025018,customer_name,Mallikarjun  Biradar ,Mallikarjun Biradar,0,INFO,
+customers,PAN_NORMALIZED,PV210731,pan,licpg6468g,LICPG6468G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210740,customer_name,"MR.  CHAVAN, UMESH","MR. CHAVAN, UMESH",0,INFO,
+customers,PAN_NORMALIZED,PV210761,pan,pqfpy6085c,PQFPY6085C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV210773,pan,LZAPD 4838 M,LZAPD4838M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210824,customer_name,"CHAVAN,  HARISH","CHAVAN, HARISH",0,INFO,
+customers,NAME_NORMALIZED,PV210842,customer_name,"MR.  NAYAK, RAVI","MR. NAYAK, RAVI",0,INFO,
+customers,NAME_NORMALIZED,PV210845,customer_name,"SMT.  SHAIKH, AYESHA","SMT. SHAIKH, AYESHA",0,INFO,
+customers,PAN_NORMALIZED,PV210914,pan,dlupv5767e,DLUPV5767E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV210917,pan,SWRPB 5755 M,SWRPB5755M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV210938,pan,LARPP 6096 C,LARPP6096C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV210974,customer_name,"HUBLIKAR,  IMRAN","HUBLIKAR, IMRAN",0,INFO,
+customers,NAME_NORMALIZED,PV210980,customer_name,"MR.  BAGEWADI, MANJUNATH","MR. BAGEWADI, MANJUNATH",0,INFO,
+customers,NAME_NORMALIZED,PV210983,customer_name,"SHAIKH,  ROOPA.","SHAIKH, ROOPA.",0,INFO,
+customers,NAME_NORMALIZED,PV210986,customer_name,"MR.  SHETTY, ARUN","MR. SHETTY, ARUN",0,INFO,
+customers,NAME_NORMALIZED,MC30025662,customer_name,Vinayak  Gowda ,Vinayak Gowda,0,INFO,
+customers,NAME_NORMALIZED,PV211025,customer_name,"KADAM,  GURURAJ","KADAM, GURURAJ",0,INFO,
+customers,PAN_NORMALIZED,PV211028,pan,JFIPP 4227 V,JFIPP4227V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30025739,customer_name,Sharanappa  Joshi ,Sharanappa Joshi,0,INFO,
+customers,PAN_NORMALIZED,PV211043,pan,JEEPC 7035 T,JEEPC7035T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211052,pan,ixkpt2365j,IXKPT2365J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211061,pan,sgdpi7149i,SGDPI7149I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211070,pan,NJHPE 2836 F,NJHPE2836F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV211121,customer_name,"HOSAMANI,  SHARANAPPA.","HOSAMANI, SHARANAPPA.",0,INFO,
+customers,PAN_NORMALIZED,PV211121,pan,egypy3259y,EGYPY3259Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211130,pan,eelpl7541c,EELPL7541C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30025998,customer_name,Joseph  Kammar ,Joseph Kammar,0,INFO,
+customers,NAME_NORMALIZED,MC30026082,customer_name,Pooja  Kammar ,Pooja Kammar,0,INFO,
+customers,NAME_NORMALIZED,PV211196,customer_name,"SMT.  KULKARNI, RENUKA.","SMT. KULKARNI, RENUKA.",0,INFO,
+customers,NAME_NORMALIZED,PV211256,customer_name,"MR.  LAMANI, IMRAN","MR. LAMANI, IMRAN",0,INFO,
+customers,PAN_NORMALIZED,PV211256,pan,aytpg4053f,AYTPG4053F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211304,pan,AGEPD 4754 D,AGEPD4754D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211346,pan,crcpm9709p,CRCPM9709P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV211349,customer_name,"KAMBLE,  HARISH","KAMBLE, HARISH",0,INFO,
+customers,PAN_NORMALIZED,PV211400,pan,ydipz4289q,YDIPZ4289Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV211436,customer_name,"SMT.  KULKARNI, SHOBHA","SMT. KULKARNI, SHOBHA",0,INFO,
+customers,PAN_NORMALIZED,PV211457,pan,oprpd2058j,OPRPD2058J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211463,pan,TTUPO 2640 K,TTUPO2640K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV211469,customer_name,"BADIGER,  RAVI","BADIGER, RAVI",0,INFO,
+customers,PAN_NORMALIZED,PV211481,pan,scppf5688s,SCPPF5688S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211496,pan,ETYPD 7472 F,ETYPD7472F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV211547,customer_name,"MR.  YARAGATTI, MALLIKARJUN","MR. YARAGATTI, MALLIKARJUN",0,INFO,
+customers,PAN_NORMALIZED,PV211619,pan,mlkpv6034g,MLKPV6034G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211640,pan,ueqpu5410f,UEQPU5410F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV211646,customer_name,"SMT.  BELAGALI, BHARATI","SMT. BELAGALI, BHARATI",0,INFO,
+customers,PAN_NORMALIZED,PV211646,pan,uwupx1800b,UWUPX1800B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211664,pan,ZZYPG 7501 P,ZZYPG7501P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV211670,customer_name,"SHIROL,  NANDINI","SHIROL, NANDINI",0,INFO,
+customers,PAN_NORMALIZED,PV211670,pan,tjjpz5008b,TJJPZ5008B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211679,pan,VKOPN 7364 W,VKOPN7364W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV211763,customer_name,"MR.  DESAI, NAVEEN","MR. DESAI, NAVEEN",0,INFO,
+customers,PAN_NORMALIZED,PV211787,pan,bqvpv9423e,BQVPV9423E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV211799,customer_name,"SMT.  BADIGER, REKHA","SMT. BADIGER, REKHA",0,INFO,
+customers,NAME_NORMALIZED,PV211832,customer_name,"PAWAR,  HANUMANT","PAWAR, HANUMANT",0,INFO,
+customers,NAME_NORMALIZED,MC30027643,customer_name,Vidya  Rao ,Vidya Rao,0,INFO,
+customers,PAN_NORMALIZED,PV211862,pan,KCHPT 4851 V,KCHPT4851V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211871,pan,FVUPI 3386 B,FVUPI3386B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211892,pan,AMXPD 8165 D,AMXPD8165D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV211907,customer_name,"SMT.  BADIGER, SUSHMA","SMT. BADIGER, SUSHMA",0,INFO,
+customers,PAN_NORMALIZED,PV211907,pan,BFGPM 2155 W,BFGPM2155W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV211916,pan,mngps3165o,MNGPS3165O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV211934,customer_name,"MR.  HUDED, SIDDAPPA","MR. HUDED, SIDDAPPA",0,INFO,
+customers,PAN_NORMALIZED,PV211934,pan,ecdpc9405s,ECDPC9405S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30027860,customer_name,Vinayak  Lamani ,Vinayak Lamani,0,INFO,
+customers,PAN_NORMALIZED,PV211946,pan,XUBPY 8399 D,XUBPY8399D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30027958,customer_name,Veeresh  Belagali ,Veeresh Belagali,0,INFO,
+customers,PAN_NORMALIZED,PV211997,pan,fzcpd4129c,FZCPD4129C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV212006,pan,qttpf5431h,QTTPF5431H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212033,customer_name,"GOWDA,  PRAKASH","GOWDA, PRAKASH",0,INFO,
+customers,PAN_NORMALIZED,PV212036,pan,OHHPC 4896 V,OHHPC4896V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV212039,pan,nqfpc8845b,NQFPC8845B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212042,customer_name,"MR.  KATTIMANI, IRFAN","MR. KATTIMANI, IRFAN",0,INFO,
+customers,NAME_NORMALIZED,PV212054,customer_name,"MR.  KATTIMANI, BASAVARAJ","MR. KATTIMANI, BASAVARAJ",0,INFO,
+customers,PAN_NORMALIZED,PV212054,pan,wwopj4271p,WWOPJ4271P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30028133,customer_name,Pooja  Mulla ,Pooja Mulla,0,INFO,
+customers,NAME_NORMALIZED,PV212084,customer_name,"DESAI,  MANJUNATH.","DESAI, MANJUNATH.",0,INFO,
+customers,PAN_NORMALIZED,PV212084,pan,KWRPX 4034 M,KWRPX4034M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV212087,pan,swdpp8741p,SWDPP8741P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV212105,pan,ZDAPM 9471 I,ZDAPM9471I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212111,customer_name,"MR.  DESAI, PRAKASH","MR. DESAI, PRAKASH",0,INFO,
+customers,NAME_NORMALIZED,PV212120,customer_name,"GUDI,  SUNIL","GUDI, SUNIL",0,INFO,
+customers,PAN_NORMALIZED,PV212120,pan,xrzpi7816p,XRZPI7816P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV212123,pan,qzepj8793h,QZEPJ8793H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212132,customer_name,"HOSAMANI,  VINAYAK","HOSAMANI, VINAYAK",0,INFO,
+customers,PAN_NORMALIZED,PV212135,pan,mdwpf9040m,MDWPF9040M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212141,customer_name,"JOSHI,  PRADEEP","JOSHI, PRADEEP",0,INFO,
+customers,NAME_NORMALIZED,PV212201,customer_name,"MR.  KATTIMANI, ASHOK","MR. KATTIMANI, ASHOK",0,INFO,
+customers,NAME_NORMALIZED,PV212237,customer_name,"HOSAMANI,  GEETA.","HOSAMANI, GEETA.",0,INFO,
+customers,PAN_NORMALIZED,PV212246,pan,VQEPI 1287 T,VQEPI1287T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212279,customer_name,"MR.  KOTAGI, SUNIL","MR. KOTAGI, SUNIL",0,INFO,
+customers,NAME_NORMALIZED,PV212288,customer_name,"SMT.  CHAVAN, VIDYA","SMT. CHAVAN, VIDYA",0,INFO,
+customers,PAN_NORMALIZED,PV212288,pan,xhbpx3914p,XHBPX3914P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV212309,pan,uqmpr8573b,UQMPR8573B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212339,customer_name,"MR.  MADAR, SHIVANAND","MR. MADAR, SHIVANAND",0,INFO,
+customers,PAN_NORMALIZED,PV212342,pan,girpm9586q,GIRPM9586Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV212360,pan,hiupp7491u,HIUPP7491U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV212417,pan,GSMPV 1544 A,GSMPV1544A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212435,customer_name,"SMT.  LAMANI, USHA","SMT. LAMANI, USHA",0,INFO,
+customers,NAME_NORMALIZED,PV212441,customer_name,"MR.  KAMBLE, GIRISH","MR. KAMBLE, GIRISH",0,INFO,
+customers,NAME_NORMALIZED,PV212477,customer_name,"MR.  JOSHI, ASHOK","MR. JOSHI, ASHOK",0,INFO,
+customers,PAN_NORMALIZED,PV212477,pan,GBDPQ 2336 G,GBDPQ2336G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV212504,pan,QACPE 9235 Z,QACPE9235Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212528,customer_name,"MENASINKAI,  KAVITA","MENASINKAI, KAVITA",0,INFO,
+customers,PAN_NORMALIZED,PV212528,pan,cgjpk4312b,CGJPK4312B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212543,customer_name,"SMT.  BIRADAR, SANGEETA","SMT. BIRADAR, SANGEETA",0,INFO,
+customers,PAN_NORMALIZED,PV212543,pan,DCWPJ 5592 F,DCWPJ5592F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212558,customer_name,"MR.  CHAVAN, RAVI","MR. CHAVAN, RAVI",0,INFO,
+customers,NAME_NORMALIZED,PV212576,customer_name,"RAO,  MANJUNATH","RAO, MANJUNATH",0,INFO,
+customers,NAME_NORMALIZED,PV212582,customer_name,"MR.  GOWDA, ANAND.","MR. GOWDA, ANAND.",0,INFO,
+customers,PAN_NORMALIZED,PV212627,pan,jmmpt4312w,JMMPT4312W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30029491,customer_name,Usha  Angadi ,Usha Angadi,0,INFO,
+customers,NAME_NORMALIZED,PV212666,customer_name,"SMT.  PAWAR, ASHA","SMT. PAWAR, ASHA",0,INFO,
+customers,NAME_NORMALIZED,MC30029708,customer_name,Mahadevi  Gudi ,Mahadevi Gudi,0,INFO,
+customers,PAN_NORMALIZED,PV212744,pan,vosca7029u,VOSCA7029U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212747,customer_name,"MR.  KADAM, HARISH.","MR. KADAM, HARISH.",0,INFO,
+customers,PAN_NORMALIZED,PV212759,pan,FRNPU 6536 Y,FRNPU6536Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV212780,pan,GOBPO 2365 M,GOBPO2365M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV212795,pan,VMKPO 5331 J,VMKPO5331J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212804,customer_name,"SMT.  NAIK, SUSHMA","SMT. NAIK, SUSHMA",0,INFO,
+customers,NAME_NORMALIZED,PV212852,customer_name,"MR.  YARAGATTI, PRAKASH","MR. YARAGATTI, PRAKASH",0,INFO,
+customers,PAN_NORMALIZED,PV212912,pan,QOFPX 4818 Y,QOFPX4818Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV212915,pan,DGZPB 3243 Z,DGZPB3243Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV212939,customer_name,"SMT.  HUBLIKAR, JYOTI","SMT. HUBLIKAR, JYOTI",0,INFO,
+customers,PAN_NORMALIZED,PV212939,pan,NRCPP 2495 R,NRCPP2495R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30030212,customer_name,Deccan  Auto  Parts  Industries ,Deccan Auto Parts Industries,0,INFO,
+customers,NAME_NORMALIZED,PV212981,customer_name,"MATHAD,  DEEPA","MATHAD, DEEPA",0,INFO,
+customers,PAN_NORMALIZED,PV212993,pan,dnfpq3334x,DNFPQ3334X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30030499,customer_name,Rajesh  Nadaf ,Rajesh Nadaf,0,INFO,
+customers,PAN_NORMALIZED,PV213092,pan,qvqpa1440i,QVQPA1440I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV213110,pan,ZDFPV 6794 C,ZDFPV6794C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV213131,customer_name,"MR.  MULLA, VINAYAK","MR. MULLA, VINAYAK",0,INFO,
+customers,PAN_NORMALIZED,PV213140,pan,zitpf6159g,ZITPF6159G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV213185,customer_name,"MATHAD,  RAMESH","MATHAD, RAMESH",0,INFO,
+customers,PAN_NORMALIZED,PV213206,pan,fdepd7395f,FDEPD7395F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30030947,customer_name,Prakash  Kammar ,Prakash Kammar,0,INFO,
+customers,NAME_NORMALIZED,PV213269,customer_name,"MR.  BELAGALI, RAGHAVENDRA","MR. BELAGALI, RAGHAVENDRA",0,INFO,
+customers,NAME_NORMALIZED,PV213305,customer_name,"MR.  SHAIKH, SANTOSH","MR. SHAIKH, SANTOSH",0,INFO,
+customers,PAN_NORMALIZED,PV213317,pan,HZTPP 1859 P,HZTPP1859P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV213326,customer_name,"SMT.  KOTAGI, REKHA","SMT. KOTAGI, REKHA",0,INFO,
+customers,NAME_NORMALIZED,PV213332,customer_name,"SMT.  CHAVAN, ROOPA","SMT. CHAVAN, ROOPA",0,INFO,
+customers,NAME_NORMALIZED,PV213350,customer_name,"MR.  MULLA, MOHAMMED","MR. MULLA, MOHAMMED",0,INFO,
+customers,PAN_NORMALIZED,PV213353,pan,ELEPN 4497 T,ELEPN4497T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV213362,customer_name,"MR.  HOSAMANI, PRAKASH","MR. HOSAMANI, PRAKASH",0,INFO,
+customers,NAME_NORMALIZED,MC30031227,customer_name,Ravi  Bhat ,Ravi Bhat,0,INFO,
+customers,PAN_NORMALIZED,PV213404,pan,ruxpp6495g,RUXPP6495G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV213416,customer_name,"MENASINKAI,  ASHA","MENASINKAI, ASHA",0,INFO,
+customers,NAME_NORMALIZED,PV213446,customer_name,"HOSAMANI,  PARVATI","HOSAMANI, PARVATI",0,INFO,
+customers,NAME_NORMALIZED,PV213449,customer_name,"MR.  PATIL, MANJUNATH","MR. PATIL, MANJUNATH",0,INFO,
+customers,NAME_NORMALIZED,PV213497,customer_name,"MR.  KATTIMANI, SHIVANAND","MR. KATTIMANI, SHIVANAND",0,INFO,
+customers,PAN_NORMALIZED,PV213509,pan,CDPPW 6247 Y,CDPPW6247Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV213554,pan,ztspa2954o,ZTSPA2954O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV213587,customer_name,"MR.  KOTAGI, SUNIL","MR. KOTAGI, SUNIL",0,INFO,
+customers,PAN_NORMALIZED,PV213647,pan,cndpq4849h,CNDPQ4849H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV213665,customer_name,"MR.  HUBLIKAR, BASAVARAJ","MR. HUBLIKAR, BASAVARAJ",0,INFO,
+customers,NAME_NORMALIZED,PV213680,customer_name,"MR.  KAMBLE, GIRISH","MR. KAMBLE, GIRISH",0,INFO,
+customers,PAN_NORMALIZED,PV213680,pan,OITPG 6691 I,OITPG6691I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV213710,pan,ELIPP 7439 S,ELIPP7439S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV213734,customer_name,"MULLA,  JOSEPH","MULLA, JOSEPH",0,INFO,
+customers,PAN_NORMALIZED,PV213734,pan,ejrpu7849q,EJRPU7849Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV213758,customer_name,"SMT.  BAGEWADI, REKHA.","SMT. BAGEWADI, REKHA.",0,INFO,
+customers,PAN_NORMALIZED,PV213779,pan,VUAPI 9718 K,VUAPI9718K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV213803,pan,uxbpg1359o,UXBPG1359O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV213806,pan,cznpi1921e,CZNPI1921E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV213821,customer_name,"KADAM,  KIRAN","KADAM, KIRAN",0,INFO,
+customers,NAME_NORMALIZED,PV213839,customer_name,"MR.  KOTAGI, SUNIL","MR. KOTAGI, SUNIL",0,INFO,
+customers,PAN_NORMALIZED,PV213839,pan,KMGPV 9475 M,KMGPV9475M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV213881,customer_name,"MR.  ANGADI, HARISH","MR. ANGADI, HARISH",0,INFO,
+customers,PAN_NORMALIZED,PV213884,pan,fnbpy8184y,FNBPY8184Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV213893,customer_name,"MR.  MULLA, SUNIL","MR. MULLA, SUNIL",0,INFO,
+customers,NAME_NORMALIZED,MC30032452,customer_name,Deepak  Mulla ,Deepak Mulla,0,INFO,
+customers,PAN_NORMALIZED,PV213929,pan,vqypr9367c,VQYPR9367C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV213932,customer_name,"SHIROL,  SHABANA","SHIROL, SHABANA",0,INFO,
+customers,NAME_NORMALIZED,PV213977,customer_name,"HUBLIKAR,  ANIL","HUBLIKAR, ANIL",0,INFO,
+customers,PAN_NORMALIZED,PV214001,pan,hvfph4493f,HVFPH4493F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214004,pan,ymspb1674f,YMSPB1674F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214016,customer_name,"MR.  SAVADI, RAVI","MR. SAVADI, RAVI",0,INFO,
+customers,NAME_NORMALIZED,PV214064,customer_name,"MR.  BELAGALI, PRASHANT","MR. BELAGALI, PRASHANT",0,INFO,
+customers,PAN_NORMALIZED,PV214076,pan,weypl6729d,WEYPL6729D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214088,pan,gpdpp4418l,GPDPP4418L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214109,pan,yynpm9597h,YYNPM9597H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214115,pan,ynypn7300a,YNYPN7300A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214121,customer_name,"MR.  SANKESHWAR, ASHOK","MR. SANKESHWAR, ASHOK",0,INFO,
+customers,PAN_NORMALIZED,PV214133,pan,cutpx2414j,CUTPX2414J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214142,pan,cafpf9875y,CAFPF9875Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214145,pan,zaupc3599s,ZAUPC3599S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214163,pan,mnspy3823x,MNSPY3823X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214169,customer_name,"GOWDA,  CHANNABASAPPA","GOWDA, CHANNABASAPPA",0,INFO,
+customers,PAN_NORMALIZED,PV214172,pan,QSDPC 8930 W,QSDPC8930W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214202,customer_name,"MR.  ANGADI, RAJESH","MR. ANGADI, RAJESH",0,INFO,
+customers,PAN_NORMALIZED,PV214202,pan,yknpx5611l,YKNPX5611L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214223,customer_name,"MR.  KAMMAR, NAGARAJ","MR. KAMMAR, NAGARAJ",0,INFO,
+customers,NAME_NORMALIZED,PV214262,customer_name,"TALWAR,  RAMESH","TALWAR, RAMESH",0,INFO,
+customers,NAME_NORMALIZED,MC30033376,customer_name,Nagaraj  Fernandes ,Nagaraj Fernandes,0,INFO,
+customers,PAN_NORMALIZED,PV214313,pan,TUAPK 2047 J,TUAPK2047J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214325,pan,zjrpj9211d,ZJRPJ9211D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214340,customer_name,"MR.  BIRADAR, SANTOSH.","MR. BIRADAR, SANTOSH.",0,INFO,
+customers,NAME_NORMALIZED,PV214343,customer_name,"KAMBLE,  NANDINI","KAMBLE, NANDINI",0,INFO,
+customers,NAME_NORMALIZED,MC30033509,customer_name,Savitri  Kotagi ,Savitri Kotagi,0,INFO,
+customers,PAN_NORMALIZED,PV214424,pan,JNNPN 3865 V,JNNPN3865V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214430,pan,aajpj2876w,AAJPJ2876W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214433,customer_name,"MR.  GUDI, HANUMANT","MR. GUDI, HANUMANT",0,INFO,
+customers,NAME_NORMALIZED,PV214466,customer_name,"FERNANDES,  NAVEEN","FERNANDES, NAVEEN",0,INFO,
+customers,PAN_NORMALIZED,PV214466,pan,cdapi1682o,CDAPI1682O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214472,pan,ttcpr2707e,TTCPR2707E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214514,customer_name,"MR.  PATIL, ANAND","MR. PATIL, ANAND",0,INFO,
+customers,PAN_NORMALIZED,PV214577,pan,ZZAPM 2262 E,ZZAPM2262E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214628,pan,RYAPR 1763 V,RYAPR1763V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214649,customer_name,"SMT.  BADIGER, KAVERI","SMT. BADIGER, KAVERI",0,INFO,
+customers,PAN_NORMALIZED,PV214649,pan,oqgpl1323u,OQGPL1323U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214655,pan,kpopd4267f,KPOPD4267F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214760,pan,KSQPA 4731 V,KSQPA4731V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214775,customer_name,"MR.  MENASINKAI, ARUN.","MR. MENASINKAI, ARUN.",0,INFO,
+customers,PAN_NORMALIZED,PV214775,pan,KRIPQ 7080 W,KRIPQ7080W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214787,pan,qylpl5629d,QYLPL5629D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214796,pan,SFRPW 5329 Q,SFRPW5329Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214799,customer_name,"BAGEWADI,  ROOPA.","BAGEWADI, ROOPA.",0,INFO,
+customers,PAN_NORMALIZED,PV214799,pan,vkopv6117n,VKOPV6117N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214811,customer_name,"KAMBLE,  HANUMANT","KAMBLE, HANUMANT",0,INFO,
+customers,NAME_NORMALIZED,PV214817,customer_name,"SHAIKH,  VIDYA","SHAIKH, VIDYA",0,INFO,
+customers,NAME_NORMALIZED,PV214838,customer_name,"KOTAGI,  SANTOSH","KOTAGI, SANTOSH",0,INFO,
+customers,NAME_NORMALIZED,PV214889,customer_name,"RAO,  HANUMANT","RAO, HANUMANT",0,INFO,
+customers,NAME_NORMALIZED,PV214907,customer_name,"SMT.  MULLA, PARVATI","SMT. MULLA, PARVATI",0,INFO,
+customers,PAN_NORMALIZED,PV214907,pan,wanpy8294n,WANPY8294N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214910,customer_name,"MR.  GUDI, HANUMANT","MR. GUDI, HANUMANT",0,INFO,
+customers,PAN_NORMALIZED,PV214922,pan,CYOPT 1988 I,CYOPT1988I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV214946,pan,MZMPC 8840 Y,MZMPC8840Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV214961,customer_name,"MR.  NADAF, VIJAY","MR. NADAF, VIJAY",0,INFO,
+customers,NAME_NORMALIZED,PV214967,customer_name,"TALWAR,  SACHIN","TALWAR, SACHIN",0,INFO,
+customers,PAN_NORMALIZED,PV214967,pan,ppwpk8765u,PPWPK8765U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV215012,customer_name,"SMT.  HEGDE, POOJA","SMT. HEGDE, POOJA",0,INFO,
+customers,NAME_NORMALIZED,PV215096,customer_name,"JADHAV,  VEERESH","JADHAV, VEERESH",0,INFO,
+customers,NAME_NORMALIZED,PV215117,customer_name,"MR.  LAMANI, UMESH","MR. LAMANI, UMESH",0,INFO,
+customers,NAME_NORMALIZED,PV215141,customer_name,"MADAR,  NAVEEN","MADAR, NAVEEN",0,INFO,
+customers,PAN_NORMALIZED,PV215159,pan,txfpy3990q,TXFPY3990Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV215180,customer_name,"ULLAGADDI,  DEEPA","ULLAGADDI, DEEPA",0,INFO,
+customers,NAME_NORMALIZED,PV215186,customer_name,"BAGEWADI,  UMESH","BAGEWADI, UMESH",0,INFO,
+customers,NAME_NORMALIZED,MC30035497,customer_name,Siddappa  Mathad ,Siddappa Mathad,0,INFO,
+customers,PAN_NORMALIZED,PV215261,pan,FGFPT 2973 B,FGFPT2973B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV215291,pan,hurpb6817g,HURPB6817G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30035721,customer_name,Vinayak  Biradar ,Vinayak Biradar,0,INFO,
+customers,NAME_NORMALIZED,PV215327,customer_name,"SMT.  ULLAGADDI, SUDHA","SMT. ULLAGADDI, SUDHA",0,INFO,
+customers,PAN_NORMALIZED,PV215327,pan,fgxpp9108e,FGXPP9108E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV215363,pan,rxspj4178y,RXSPJ4178Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV215390,customer_name,"HIREMATH,  RAVI.","HIREMATH, RAVI.",0,INFO,
+customers,PAN_NORMALIZED,PV215390,pan,puepq9575m,PUEPQ9575M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV215468,customer_name,"SMT.  JADHAV, BHARATI","SMT. JADHAV, BHARATI",0,INFO,
+customers,NAME_NORMALIZED,PV215477,customer_name,"MR.  BAGEWADI, MAHESH","MR. BAGEWADI, MAHESH",0,INFO,
+customers,PAN_NORMALIZED,PV215513,pan,dizpr8512c,DIZPR8512C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV215519,pan,HILPY 8229 K,HILPY8229K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30036232,customer_name,Anil  Madar ,Anil Madar,0,INFO,
+customers,NAME_NORMALIZED,PV215531,customer_name,"MR.  JOSHI, PRADEEP","MR. JOSHI, PRADEEP",0,INFO,
+customers,PAN_NORMALIZED,PV215558,pan,vwocu6916r,VWOCU6916R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV215567,pan,njhpx6736e,NJHPX6736E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV215582,pan,EDSPI 6350 T,EDSPI6350T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV215588,pan,vlxps9143p,VLXPS9143P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV215591,pan,mhrpt9108m,MHRPT9108M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV215606,customer_name,"MR.  KAMBLE, RAGHAVENDRA","MR. KAMBLE, RAGHAVENDRA",0,INFO,
+customers,PAN_NORMALIZED,PV215669,pan,SXMPP 9747 W,SXMPP9747W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV215684,customer_name,"NAIK,  SURESH","NAIK, SURESH",0,INFO,
+customers,PAN_NORMALIZED,PV215684,pan,PSXPQ 4801 A,PSXPQ4801A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV215711,pan,hhopr6901z,HHOPR6901Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30036722,customer_name,Arun  Mulla ,Arun Mulla,0,INFO,
+customers,PAN_NORMALIZED,PV215747,pan,tptch2998y,TPTCH2998Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV215771,pan,hbfpf5047i,HBFPF5047I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV215801,customer_name,"MADAR,  BASAVARAJ","MADAR, BASAVARAJ",0,INFO,
+customers,PAN_NORMALIZED,PV215846,pan,fmspg9353r,FMSPG9353R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV215852,customer_name,"GOWDA,  SHARANAPPA","GOWDA, SHARANAPPA",0,INFO,
+customers,PAN_NORMALIZED,PV215945,pan,FJRPQ 9521 R,FJRPQ9521R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV216014,pan,ODKPZ 4715 N,ODKPZ4715N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216038,customer_name,"PATIL,  VIJAY","PATIL, VIJAY",0,INFO,
+customers,NAME_NORMALIZED,MC30037443,customer_name,Pradeep  Patil ,Pradeep Patil,0,INFO,
+customers,PAN_NORMALIZED,PV216095,pan,dfipn7769q,DFIPN7769Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV216176,pan,nkwpv5448f,NKWPV5448F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216188,customer_name,"MR.  KAMMAR, SANTOSH","MR. KAMMAR, SANTOSH",0,INFO,
+customers,PAN_NORMALIZED,PV216203,pan,CNCPM 8240 H,CNCPM8240H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216227,customer_name,"MR.  GUDI, SUNIL","MR. GUDI, SUNIL",0,INFO,
+customers,PAN_NORMALIZED,PV216257,pan,XDHPR 2738 H,XDHPR2738H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216272,customer_name,"SMT.  KOTAGI, PARVATI","SMT. KOTAGI, PARVATI",0,INFO,
+customers,PAN_NORMALIZED,PV216341,pan,qejpg8011p,QEJPG8011P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216344,customer_name,"MR.  LAMANI, IMRAN","MR. LAMANI, IMRAN",0,INFO,
+customers,PAN_NORMALIZED,PV216353,pan,drrpg7771l,DRRPG7771L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV216356,pan,QSRPF 6498 G,QSRPF6498G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216428,customer_name,"SMT.  KOTAGI, SHILPA.","SMT. KOTAGI, SHILPA.",0,INFO,
+customers,NAME_NORMALIZED,PV216431,customer_name,"HIREMATH,  RAVI","HIREMATH, RAVI",0,INFO,
+customers,NAME_NORMALIZED,PV216440,customer_name,"SMT.  KULKARNI, AYESHA","SMT. KULKARNI, AYESHA",0,INFO,
+customers,PAN_NORMALIZED,PV216440,pan,vchpr6868t,VCHPR6868T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30038430,customer_name,Jyoti  Lamani ,Jyoti Lamani,0,INFO,
+customers,PAN_NORMALIZED,PV216479,pan,cirpe9076s,CIRPE9076S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV216539,pan,setpd7652e,SETPD7652E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV216551,pan,ZKLPD 1277 V,ZKLPD1277V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV216557,pan,yehpk2320r,YEHPK2320R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV216569,pan,ypupr6947x,YPUPR6947X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV216578,pan,OZDPD 2907 L,OZDPD2907L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216584,customer_name,"MR.  MATHAD, PRASHANT","MR. MATHAD, PRASHANT",0,INFO,
+customers,NAME_NORMALIZED,PV216587,customer_name,"SMT.  KAMMAR, SHOBHA","SMT. KAMMAR, SHOBHA",0,INFO,
+customers,PAN_NORMALIZED,PV216587,pan,xfwpr4477a,XFWPR4477A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216632,customer_name,"MR.  KAMMAR, VINAYAK","MR. KAMMAR, VINAYAK",0,INFO,
+customers,PAN_NORMALIZED,PV216632,pan,qoppa9806o,QOPPA9806O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV216647,pan,UNCPQ 5400 I,UNCPQ5400I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216650,customer_name,"SMT.  SANKESHWAR, ROOPA.","SMT. SANKESHWAR, ROOPA.",0,INFO,
+customers,NAME_NORMALIZED,PV216677,customer_name,"GUDI,  SACHIN","GUDI, SACHIN",0,INFO,
+customers,PAN_NORMALIZED,PV216692,pan,HDEPZ 1158 O,HDEPZ1158O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV216707,pan,lrtpl9958a,LRTPL9958A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV216737,pan,TDIPJ 1330 Z,TDIPJ1330Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216749,customer_name,"MR.  NAYAK, SURESH","MR. NAYAK, SURESH",0,INFO,
+customers,PAN_NORMALIZED,PV216749,pan,spopy2011o,SPOPY2011O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV216764,pan,axfpo6423c,AXFPO6423C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV216776,pan,bumpr2371h,BUMPR2371H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216806,customer_name,"HOSAMANI,  NANDINI","HOSAMANI, NANDINI",0,INFO,
+customers,PAN_NORMALIZED,PV216806,pan,PIFPT 5073 N,PIFPT5073N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216836,customer_name,"MATHAD,  ANITA","MATHAD, ANITA",0,INFO,
+customers,NAME_NORMALIZED,MC30039466,customer_name,Pooja  Angadi ,Pooja Angadi,0,INFO,
+customers,NAME_NORMALIZED,PV216917,customer_name,"SMT.  SHETTY, AYESHA","SMT. SHETTY, AYESHA",0,INFO,
+customers,PAN_NORMALIZED,PV216947,pan,obopl5585p,OBOPL5585P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216956,customer_name,"MR.  KATTIMANI, HANUMANT","MR. KATTIMANI, HANUMANT",0,INFO,
+customers,NAME_NORMALIZED,MC30039578,customer_name,Shobha  Shaikh ,Shobha Shaikh,0,INFO,
+customers,NAME_NORMALIZED,PV216965,customer_name,"MR.  TALWAR, RAMESH","MR. TALWAR, RAMESH",0,INFO,
+customers,PAN_NORMALIZED,PV216968,pan,ssdph3002g,SSDPH3002G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV216998,customer_name,"LAMANI,  SAVITRI","LAMANI, SAVITRI",0,INFO,
+customers,PAN_NORMALIZED,PV217025,pan,ruwpp4619o,RUWPP4619O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217031,pan,IHEPR 6867 W,IHEPR6867W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30039809,customer_name,Bharati  Gudi ,Bharati Gudi,0,INFO,
+customers,PAN_NORMALIZED,PV217073,pan,rlfpc7201y,RLFPC7201Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217079,pan,ngxpw5452t,NGXPW5452T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV217109,customer_name,"DESAI,  ANITA","DESAI, ANITA",0,INFO,
+customers,PAN_NORMALIZED,PV217109,pan,SQUPT 7618 C,SQUPT7618C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217133,pan,hxvpk5045g,HXVPK5045G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV217145,customer_name,"MR.  HOSAMANI, SHIVANAND","MR. HOSAMANI, SHIVANAND",0,INFO,
+customers,PAN_NORMALIZED,PV217151,pan,OQVPF 8995 K,OQVPF8995K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217157,pan,gomph9370m,GOMPH9370M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV217184,customer_name,"MR.  KOTAGI, GURURAJ","MR. KOTAGI, GURURAJ",0,INFO,
+customers,NAME_NORMALIZED,PV217187,customer_name,"NADAF,  PARVATI","NADAF, PARVATI",0,INFO,
+customers,NAME_NORMALIZED,PV217211,customer_name,"MR.  NADAF, GURURAJ","MR. NADAF, GURURAJ",0,INFO,
+customers,NAME_NORMALIZED,MC30040229,customer_name,Priya  Nadaf ,Priya Nadaf,0,INFO,
+customers,NAME_NORMALIZED,PV217268,customer_name,"NAIK,  MANJUNATH","NAIK, MANJUNATH",0,INFO,
+customers,NAME_NORMALIZED,PV217292,customer_name,"KATTIMANI,  JOSEPH","KATTIMANI, JOSEPH",0,INFO,
+customers,PAN_NORMALIZED,PV217319,pan,TLDPT 7308 Q,TLDPT7308Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217322,pan,TEHPN 4688 M,TEHPN4688M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217325,pan,YOWPT 6767 T,YOWPT6767T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217328,pan,RJMPX 3880 H,RJMPX3880H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217349,pan,TNTPB 7644 M,TNTPB7644M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV217358,customer_name,"YARAGATTI,  USHA","YARAGATTI, USHA",0,INFO,
+customers,NAME_NORMALIZED,MC30040523,customer_name,Shivanand  Bagewadi ,Shivanand Bagewadi,0,INFO,
+customers,PAN_NORMALIZED,PV217421,pan,CKGPS 3210 S,CKGPS3210S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV217433,customer_name,"YARAGATTI,  SHIVANAND","YARAGATTI, SHIVANAND",0,INFO,
+customers,PAN_NORMALIZED,PV217466,pan,kwnpw1730f,KWNPW1730F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV217469,customer_name,"MR.  KADAM, ARUN","MR. KADAM, ARUN",0,INFO,
+customers,NAME_NORMALIZED,MC30040852,customer_name,Siddappa  Huded ,Siddappa Huded,0,INFO,
+customers,PAN_NORMALIZED,PV217514,pan,joups7734p,JOUPS7734P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV217538,customer_name,"KATTIMANI,  MALLIKARJUN","KATTIMANI, MALLIKARJUN",0,INFO,
+customers,PAN_NORMALIZED,PV217541,pan,luhpx5892k,LUHPX5892K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV217589,customer_name,"BADIGER,  RAMESH","BADIGER, RAMESH",0,INFO,
+customers,PAN_NORMALIZED,PV217589,pan,GTMPD 8391 Q,GTMPD8391Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV217598,customer_name,"SMT.  PAWAR, SUNITA","SMT. PAWAR, SUNITA",0,INFO,
+customers,NAME_NORMALIZED,PV217616,customer_name,"MR.  SHETTY, ASHOK","MR. SHETTY, ASHOK",0,INFO,
+customers,PAN_NORMALIZED,PV217619,pan,ufhpw5701p,UFHPW5701P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217652,pan,dbrpi3450n,DBRPI3450N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217730,pan,zcypy3254s,ZCYPY3254S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217742,pan,blpph7879v,BLPPH7879V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV217751,customer_name,"MR.  SHAIKH, RAJESH","MR. SHAIKH, RAJESH",0,INFO,
+customers,PAN_NORMALIZED,PV217757,pan,fejpe7944r,FEJPE7944R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV217760,customer_name,"SHIROL,  MAHADEVI","SHIROL, MAHADEVI",0,INFO,
+customers,NAME_NORMALIZED,MC30041461,customer_name,Irfan  Huded ,Irfan Huded,0,INFO,
+customers,PAN_NORMALIZED,PV217811,pan,bsopm5005g,BSOPM5005G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217826,pan,VSVPJ 1881 R,VSVPJ1881R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217835,pan,jncpb4611e,JNCPB4611E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217856,pan,fwdpg3835d,FWDPG3835D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV217865,pan,wxspr2580w,WXSPR2580W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30041713,customer_name,Veeresh  Rao ,Veeresh Rao,0,INFO,
+customers,NAME_NORMALIZED,PV217922,customer_name,"KAMBLE,  PRADEEP","KAMBLE, PRADEEP",0,INFO,
+customers,NAME_NORMALIZED,PV217949,customer_name,"MR.  LAMANI, ANIL.","MR. LAMANI, ANIL.",0,INFO,
+customers,NAME_NORMALIZED,PV217955,customer_name,"NAYAK,  MAHADEVI","NAYAK, MAHADEVI",0,INFO,
+customers,PAN_NORMALIZED,PV218009,pan,wedpc4802i,WEDPC4802I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218012,customer_name,"MR.  JOSHI, ANAND","MR. JOSHI, ANAND",0,INFO,
+customers,PAN_NORMALIZED,PV218012,pan,umspr7359x,UMSPR7359X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218024,customer_name,"MR.  CHAVAN, MAHESH","MR. CHAVAN, MAHESH",0,INFO,
+customers,NAME_NORMALIZED,PV218036,customer_name,"MR.  KADAM, BASAVARAJ","MR. KADAM, BASAVARAJ",0,INFO,
+customers,NAME_NORMALIZED,PV218084,customer_name,"MR.  GUDI, GURURAJ","MR. GUDI, GURURAJ",0,INFO,
+customers,PAN_NORMALIZED,PV218093,pan,hrspy2890w,HRSPY2890W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218117,pan,KEQPY 4816 I,KEQPY4816I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218120,pan,qfapn2383c,QFAPN2383C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218126,pan,snapp5332x,SNAPP5332X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218138,customer_name,"KATTIMANI,  HANUMANT","KATTIMANI, HANUMANT",0,INFO,
+customers,PAN_NORMALIZED,PV218138,pan,AXPPG 8174 L,AXPPG8174L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218216,customer_name,"SMT.  TALWAR, SHOBHA","SMT. TALWAR, SHOBHA",0,INFO,
+customers,PAN_NORMALIZED,PV218228,pan,ynypx1802o,YNYPX1802O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218234,pan,EVXPJ 4141 M,EVXPJ4141M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218246,pan,cmhcf3178g,CMHCF3178G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30042595,customer_name,Harish  Joshi ,Harish Joshi,0,INFO,
+customers,PAN_NORMALIZED,PV218258,pan,ilcpz1253r,ILCPZ1253R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30042623,customer_name,Vinayak  Desai ,Vinayak Desai,0,INFO,
+customers,PAN_NORMALIZED,PV218276,pan,uhypz9609q,UHYPZ9609Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218279,pan,jarpg1796x,JARPG1796X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218285,pan,SZYPZ 2644 S,SZYPZ2644S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218318,customer_name,"GUDI,  ROOPA","GUDI, ROOPA",0,INFO,
+customers,NAME_NORMALIZED,PV218321,customer_name,"SMT.  NADAF, SHOBHA","SMT. NADAF, SHOBHA",0,INFO,
+customers,PAN_NORMALIZED,PV218321,pan,llvpq7544q,LLVPQ7544Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218324,customer_name,"MR.  KATTIMANI, BASAVARAJ","MR. KATTIMANI, BASAVARAJ",0,INFO,
+customers,PAN_NORMALIZED,PV218330,pan,lcrpo5762k,LCRPO5762K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30042826,customer_name,Pooja  Desai ,Pooja Desai,0,INFO,
+customers,NAME_NORMALIZED,MC30042980,customer_name,Mallikarjun  Mulla ,Mallikarjun Mulla,0,INFO,
+customers,NAME_NORMALIZED,PV218435,customer_name,"SHETTY,  DEEPA","SHETTY, DEEPA",0,INFO,
+customers,NAME_NORMALIZED,PV218453,customer_name,"KADAM,  HANUMANT","KADAM, HANUMANT",0,INFO,
+customers,PAN_NORMALIZED,PV218453,pan,pxrpn9403o,PXRPN9403O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218456,customer_name,"PAWAR,  RAVI","PAWAR, RAVI",0,INFO,
+customers,NAME_NORMALIZED,PV218459,customer_name,"FERNANDES,  POOJA","FERNANDES, POOJA",0,INFO,
+customers,PAN_NORMALIZED,PV218489,pan,qbgpg8932t,QBGPG8932T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218492,pan,jgkpo3411r,JGKPO3411R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218546,pan,AWRPP 1011 N,AWRPP1011N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218552,pan,vnepl8619a,VNEPL8619A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30043470,customer_name,Usha  Menasinkai ,Usha Menasinkai,0,INFO,
+customers,NAME_NORMALIZED,PV218636,customer_name,"NAIK,  USHA.","NAIK, USHA.",0,INFO,
+customers,PAN_NORMALIZED,PV218636,pan,uhups8862k,UHUPS8862K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218660,pan,BLLPQ 8889 Y,BLLPQ8889Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218672,pan,wvypt5716o,WVYPT5716O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218678,customer_name,"NADAF,  GURURAJ","NADAF, GURURAJ",0,INFO,
+customers,PAN_NORMALIZED,PV218696,pan,HRZPY 1819 C,HRZPY1819C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218702,customer_name,"MR.  KULKARNI, RAMESH","MR. KULKARNI, RAMESH",0,INFO,
+customers,PAN_NORMALIZED,PV218702,pan,cjlpk6615d,CJLPK6615D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218714,pan,cnbpf5561x,CNBPF5561X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218717,customer_name,"ANGADI,  ASHA","ANGADI, ASHA",0,INFO,
+customers,PAN_NORMALIZED,PV218717,pan,HVJPX 9113 Y,HVJPX9113Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218837,customer_name,"SMT.  LAMANI, NEHA.","SMT. LAMANI, NEHA.",0,INFO,
+customers,NAME_NORMALIZED,PV218852,customer_name,"MR.  LAMANI, MALLIKARJUN.","MR. LAMANI, MALLIKARJUN.",0,INFO,
+customers,PAN_NORMALIZED,PV218882,pan,madpx1773a,MADPX1773A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218924,customer_name,"HIREMATH,  NANDINI","HIREMATH, NANDINI",0,INFO,
+customers,NAME_NORMALIZED,PV218936,customer_name,"MR.  SHIROL, GIRISH","MR. SHIROL, GIRISH",0,INFO,
+customers,PAN_NORMALIZED,PV218936,pan,EGMPK 7568 B,EGMPK7568B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218969,customer_name,"MR.  KADAM, BASAVARAJ.","MR. KADAM, BASAVARAJ.",0,INFO,
+customers,PAN_NORMALIZED,PV218969,pan,snbpo3487c,SNBPO3487C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV218987,pan,GYIPS 5699 G,GYIPS5699G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV218999,customer_name,"MR.  KOTAGI, RAGHAVENDRA","MR. KOTAGI, RAGHAVENDRA",0,INFO,
+customers,NAME_NORMALIZED,MC30044387,customer_name,Ayesha  Kulkarni ,Ayesha Kulkarni,0,INFO,
+customers,NAME_NORMALIZED,PV219083,customer_name,"MATHAD,  KIRAN.","MATHAD, KIRAN.",0,INFO,
+customers,PAN_NORMALIZED,PV219107,pan,sowpt9946i,SOWPT9946I,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219140,pan,LVNPF 6800 T,LVNPF6800T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219173,pan,orapf6163c,ORAPF6163C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219194,pan,qutpa4253q,QUTPA4253Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219203,pan,MYAPB 6560 K,MYAPB6560K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219239,pan,hvopo6658z,HVOPO6658Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV219245,customer_name,"MR.  KAMBLE, MALLIKARJUN","MR. KAMBLE, MALLIKARJUN",0,INFO,
+customers,PAN_NORMALIZED,PV219269,pan,dagps4759o,DAGPS4759O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219287,pan,aizpd8731m,AIZPD8731M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219290,pan,YPSPU 1836 U,YPSPU1836U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219302,pan,hqvpr1844m,HQVPR1844M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219320,pan,jhmpo5347a,JHMPO5347A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219344,pan,xolpi4156b,XOLPI4156B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30045164,customer_name,Parvati  Shirol ,Parvati Shirol,0,INFO,
+customers,PAN_NORMALIZED,PV219368,pan,ypkpn5560q,YPKPN5560Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV219410,customer_name,"NAIK,  ANIL","NAIK, ANIL",0,INFO,
+customers,PAN_NORMALIZED,PV219449,pan,jvgpj9470k,JVGPJ9470K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219455,pan,nggpt5419b,NGGPT5419B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30045402,customer_name,Sunil  Biradar ,Sunil Biradar,0,INFO,
+customers,PAN_NORMALIZED,PV219524,pan,nwspf2206t,NWSPF2206T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219539,pan,TKKPH 3527 Z,TKKPH3527Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219575,pan,prepi4328m,PREPI4328M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV219584,customer_name,"SMT.  NAYAK, ROOPA","SMT. NAYAK, ROOPA",0,INFO,
+customers,PAN_NORMALIZED,PV219584,pan,ahppy3001l,AHPPY3001L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219623,pan,PVVPP 7488 H,PVVPP7488H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV219695,customer_name,"GOWDA,  ARUN","GOWDA, ARUN",0,INFO,
+customers,NAME_NORMALIZED,PV219698,customer_name,"SMT.  BAGEWADI, NANDINI.","SMT. BAGEWADI, NANDINI.",0,INFO,
+customers,NAME_NORMALIZED,MC30045983,customer_name,Kiran  Bagewadi ,Kiran Bagewadi,0,INFO,
+customers,PAN_NORMALIZED,PV219716,pan,jdeph3392j,JDEPH3392J,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV219731,customer_name,"SMT.  KULKARNI, SANGEETA.","SMT. KULKARNI, SANGEETA.",0,INFO,
+customers,PAN_NORMALIZED,PV219731,pan,RAVPQ 4542 Z,RAVPQ4542Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV219746,customer_name,"MR.  SHAIKH, MANJUNATH","MR. SHAIKH, MANJUNATH",0,INFO,
+customers,NAME_NORMALIZED,MC30046123,customer_name,Deepa  Madar ,Deepa Madar,0,INFO,
+customers,NAME_NORMALIZED,PV219779,customer_name,"HUDED,  RAVI","HUDED, RAVI",0,INFO,
+customers,NAME_NORMALIZED,PV219785,customer_name,"MR.  CHAVAN, CHANNABASAPPA","MR. CHAVAN, CHANNABASAPPA",0,INFO,
+customers,NAME_NORMALIZED,PV219800,customer_name,"KAMMAR,  RAGHAVENDRA","KAMMAR, RAGHAVENDRA",0,INFO,
+customers,NAME_NORMALIZED,PV219803,customer_name,"MR.  BHAT, BASAVARAJ","MR. BHAT, BASAVARAJ",0,INFO,
+customers,PAN_NORMALIZED,PV219803,pan,elapu8271n,ELAPU8271N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219821,pan,vsaps3365l,VSAPS3365L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV219833,customer_name,"MR.  HEGDE, KIRAN","MR. HEGDE, KIRAN",0,INFO,
+customers,NAME_NORMALIZED,PV219836,customer_name,"MULLA,  JYOTI","MULLA, JYOTI",0,INFO,
+customers,PAN_NORMALIZED,PV219842,pan,roapk9619p,ROAPK9619P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV219854,customer_name,"SHIROL,  MANJUNATH.","SHIROL, MANJUNATH.",0,INFO,
+customers,NAME_NORMALIZED,PV219869,customer_name,"MR.  HEGDE, JOSEPH","MR. HEGDE, JOSEPH",0,INFO,
+customers,PAN_NORMALIZED,PV219902,pan,QSQPK 7889 O,QSQPK7889O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219908,pan,gtzpp4966h,GTZPP4966H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV219911,pan,XRMPU 1086 S,XRMPU1086S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV219956,customer_name,"BADIGER,  MOHAMMED","BADIGER, MOHAMMED",0,INFO,
+customers,PAN_NORMALIZED,PV219956,pan,janpf9184p,JANPF9184P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV219998,customer_name,"MR.  D'SOUZA, IRFAN","MR. D'SOUZA, IRFAN",0,INFO,
+customers,PAN_NORMALIZED,PV220001,pan,tpjpu5951a,TPJPU5951A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV220013,customer_name,"MR.  HOSAMANI, VEERESH","MR. HOSAMANI, VEERESH",0,INFO,
+customers,NAME_NORMALIZED,PV220019,customer_name,"MR.  HOSAMANI, MOHAMMED","MR. HOSAMANI, MOHAMMED",0,INFO,
+customers,NAME_NORMALIZED,PV220037,customer_name,"SMT.  HUBLIKAR, KAVITA","SMT. HUBLIKAR, KAVITA",0,INFO,
+customers,PAN_NORMALIZED,PV220070,pan,bxapa1705c,BXAPA1705C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV220073,pan,SQQPL 3250 V,SQQPL3250V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV220079,customer_name,"MR.  LAMANI, IMRAN","MR. LAMANI, IMRAN",0,INFO,
+customers,PAN_NORMALIZED,PV220079,pan,rfypq1348q,RFYPQ1348Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30046858,customer_name,Veeresh  Ullagaddi ,Veeresh Ullagaddi,0,INFO,
+customers,NAME_NORMALIZED,PV220097,customer_name,"SMT.  KADAM, DEEPA","SMT. KADAM, DEEPA",0,INFO,
+customers,NAME_NORMALIZED,MC30046977,customer_name,Basavaraj  Gudi ,Basavaraj Gudi,0,INFO,
+customers,PAN_NORMALIZED,PV220148,pan,OILPS 5310 T,OILPS5310T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV220160,pan,jogpz6827o,JOGPZ6827O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV220181,customer_name,"HOSAMANI,  MARY","HOSAMANI, MARY",0,INFO,
+customers,NAME_NORMALIZED,MC30047096,customer_name,Lakshmi  Mathad ,Lakshmi Mathad,0,INFO,
+customers,PAN_NORMALIZED,PV220187,pan,vnppd7855v,VNPPD7855V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV220202,pan,kyrpi3262w,KYRPI3262W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV220205,customer_name,"SHIROL,  SACHIN","SHIROL, SACHIN",0,INFO,
+customers,NAME_NORMALIZED,PV220214,customer_name,"MR.  KULKARNI, GIRISH","MR. KULKARNI, GIRISH",0,INFO,
+customers,PAN_NORMALIZED,PV220223,pan,HWSPM 7404 C,HWSPM7404C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV220250,pan,WGOPX 2462 U,WGOPX2462U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV220256,customer_name,"MR.  BADIGER, CHANNABASAPPA","MR. BADIGER, CHANNABASAPPA",0,INFO,
+customers,NAME_NORMALIZED,PV220283,customer_name,"HIREMATH,  ARUN","HIREMATH, ARUN",0,INFO,
+customers,PAN_NORMALIZED,PV220283,pan,VQUPD 6019 D,VQUPD6019D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV220307,pan,ivgpl1700n,IVGPL1700N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV220325,customer_name,"SMT.  PATIL, BHARATI","SMT. PATIL, BHARATI",0,INFO,
+customers,NAME_NORMALIZED,PV220361,customer_name,"MR.  SHAIKH, SANTOSH.","MR. SHAIKH, SANTOSH.",0,INFO,
+customers,PAN_NORMALIZED,PV220388,pan,dzfpy9656p,DZFPY9656P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30047579,customer_name,Pradeep  Rao ,Pradeep Rao,0,INFO,
+customers,NAME_NORMALIZED,MC30047586,customer_name,Jyoti  Badiger ,Jyoti Badiger,0,INFO,
+customers,NAME_NORMALIZED,PV220421,customer_name,"MR.  NADAF, JOSEPH","MR. NADAF, JOSEPH",0,INFO,
+customers,PAN_NORMALIZED,PV220454,pan,SUEPI 8685 C,SUEPI8685C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30047775,customer_name,Ayesha  Fernandes ,Ayesha Fernandes,0,INFO,
+customers,PAN_NORMALIZED,PV220478,pan,bctpc4586s,BCTPC4586S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV220487,pan,ZLEPB 5046 D,ZLEPB5046D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV220502,customer_name,"MR.  BELAGALI, JOSEPH","MR. BELAGALI, JOSEPH",0,INFO,
+customers,NAME_NORMALIZED,PV220514,customer_name,"MR.  PAWAR, RAJESH","MR. PAWAR, RAJESH",0,INFO,
+customers,NAME_NORMALIZED,MC30047880,customer_name,Raghavendra  Angadi ,Raghavendra Angadi,0,INFO,
+customers,PAN_NORMALIZED,PV220562,pan,dpxpg2010q,DPXPG2010Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV220574,customer_name,"MR.  KADAM, MANJUNATH","MR. KADAM, MANJUNATH",0,INFO,
+customers,PAN_NORMALIZED,PV220577,pan,tgepb6188d,TGEPB6188D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV220652,customer_name,"CHAVAN,  BHARATI","CHAVAN, BHARATI",0,INFO,
+customers,PAN_NORMALIZED,PV220652,pan,utspw5503r,UTSPW5503R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV220658,pan,dptpp7951a,DPTPP7951A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV220661,pan,piuph6801c,PIUPH6801C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV220667,customer_name,"SMT.  MATHAD, SHABANA","SMT. MATHAD, SHABANA",0,INFO,
+customers,PAN_NORMALIZED,PV220685,pan,eqjpx6530k,EQJPX6530K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV220724,pan,ullpw3906b,ULLPW3906B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV220733,pan,jfgpb7384f,JFGPB7384F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV220736,customer_name,"HOSAMANI,  CHANNABASAPPA","HOSAMANI, CHANNABASAPPA",0,INFO,
+customers,NAME_NORMALIZED,PV220769,customer_name,"MR.  ANGADI, SURESH","MR. ANGADI, SURESH",0,INFO,
+customers,PAN_NORMALIZED,PV220787,pan,licpb5031x,LICPB5031X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV220811,pan,MCMPO 8731 H,MCMPO8731H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV220823,customer_name,"MR.  PATIL, IRFAN.","MR. PATIL, IRFAN.",0,INFO,
+customers,NAME_NORMALIZED,PV220829,customer_name,"NAYAK,  USHA","NAYAK, USHA",0,INFO,
+customers,NAME_NORMALIZED,PV220844,customer_name,"MR.  MULLA, RAJESH","MR. MULLA, RAJESH",0,INFO,
+customers,NAME_NORMALIZED,PV220850,customer_name,"SMT.  ANGADI, SAVITRI","SMT. ANGADI, SAVITRI",0,INFO,
+customers,PAN_NORMALIZED,PV220850,pan,ppbpy3886k,PPBPY3886K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV220997,pan,aqupb5801y,AQUPB5801Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221000,pan,wfrpm8241l,WFRPM8241L,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221015,pan,ZIPPI 9500 R,ZIPPI9500R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221024,customer_name,"MR.  KADAM, UMESH","MR. KADAM, UMESH",0,INFO,
+customers,NAME_NORMALIZED,PV221063,customer_name,"MR.  NAYAK, ASHOK","MR. NAYAK, ASHOK",0,INFO,
+customers,PAN_NORMALIZED,PV221063,pan,dxmpc5559o,DXMPC5559O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221078,customer_name,"MR.  KULKARNI, VIJAY.","MR. KULKARNI, VIJAY.",0,INFO,
+customers,NAME_NORMALIZED,PV221099,customer_name,"MR.  MATHAD, SHIVANAND","MR. MATHAD, SHIVANAND",0,INFO,
+customers,PAN_NORMALIZED,PV221099,pan,jnopu7416z,JNOPU7416Z,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221114,pan,ZUDPO 1910 U,ZUDPO1910U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221126,pan,EZIPT 7125 N,EZIPT7125N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221159,pan,niopr7242m,NIOPR7242M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221162,customer_name,"HUBLIKAR,  SHIVANAND","HUBLIKAR, SHIVANAND",0,INFO,
+customers,NAME_NORMALIZED,PV221174,customer_name,"HIREMATH,  ROOPA","HIREMATH, ROOPA",0,INFO,
+customers,PAN_NORMALIZED,PV221192,pan,qnppn7599b,QNPPN7599B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221228,customer_name,"MR.  KAMMAR, ASHOK","MR. KAMMAR, ASHOK",0,INFO,
+customers,PAN_NORMALIZED,PV221228,pan,jmvpf5597x,JMVPF5597X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221267,customer_name,"BADIGER,  SACHIN","BADIGER, SACHIN",0,INFO,
+customers,PAN_NORMALIZED,PV221291,pan,xexpj9230w,XEXPJ9230W,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221318,pan,MWSPO 5108 D,MWSPO5108D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221324,pan,XIVPV 8028 O,XIVPV8028O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221327,pan,xcgpm8569m,XCGPM8569M,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30049819,customer_name,Manjunath  Kamble ,Manjunath Kamble,0,INFO,
+customers,NAME_NORMALIZED,PV221393,customer_name,"KAMBLE,  SHIVANAND","KAMBLE, SHIVANAND",0,INFO,
+customers,PAN_NORMALIZED,PV221408,pan,vdnpo2292u,VDNPO2292U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221441,customer_name,"BAGEWADI,  PRIYA","BAGEWADI, PRIYA",0,INFO,
+customers,PAN_NORMALIZED,PV221453,pan,VNVPH 9130 Q,VNVPH9130Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221456,customer_name,"SMT.  LAMANI, LAKSHMI","SMT. LAMANI, LAKSHMI",0,INFO,
+customers,PAN_NORMALIZED,PV221456,pan,fdvpz6251u,FDVPZ6251U,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221462,customer_name,"FERNANDES,  UMESH","FERNANDES, UMESH",0,INFO,
+customers,PAN_NORMALIZED,PV221480,pan,wuqpg2583n,WUQPG2583N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221483,pan,zaipe7356a,ZAIPE7356A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221489,customer_name,"SMT.  D'SOUZA, REKHA","SMT. D'SOUZA, REKHA",0,INFO,
+customers,PAN_NORMALIZED,PV221513,pan,ddgpb1968y,DDGPB1968Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221525,pan,uqmpl5588b,UQMPL5588B,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221540,pan,HTQPV 7125 R,HTQPV7125R,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221552,customer_name,"GUDI,  PRADEEP","GUDI, PRADEEP",0,INFO,
+customers,PAN_NORMALIZED,PV221552,pan,inqpl1632a,INQPL1632A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221570,customer_name,"SMT.  FERNANDES, NANDINI","SMT. FERNANDES, NANDINI",0,INFO,
+customers,NAME_NORMALIZED,PV221573,customer_name,"SMT.  RAO, ASHA","SMT. RAO, ASHA",0,INFO,
+customers,NAME_NORMALIZED,PV221597,customer_name,"SMT.  RAO, SUDHA","SMT. RAO, SUDHA",0,INFO,
+customers,NAME_NORMALIZED,PV221609,customer_name,"MR.  SHIROL, BASAVARAJ","MR. SHIROL, BASAVARAJ",0,INFO,
+customers,PAN_NORMALIZED,PV221624,pan,RYFPN 9048 S,RYFPN9048S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221648,customer_name,"MR.  YARAGATTI, VIJAY","MR. YARAGATTI, VIJAY",0,INFO,
+customers,PAN_NORMALIZED,PV221651,pan,ldnpd1868h,LDNPD1868H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221666,pan,gxbpu4806t,GXBPU4806T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221687,pan,nfppv4547v,NFPPV4547V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30050624,customer_name,Deccan  Auto  Parts  Industries ,Deccan Auto Parts Industries,0,INFO,
+customers,NAME_NORMALIZED,PV221699,customer_name,"MR.  HEGDE, NAGARAJ","MR. HEGDE, NAGARAJ",0,INFO,
+customers,NAME_NORMALIZED,PV221714,customer_name,"SMT.  JOSHI, SHOBHA","SMT. JOSHI, SHOBHA",0,INFO,
+customers,NAME_NORMALIZED,PV221780,customer_name,"SMT.  JADHAV, REKHA","SMT. JADHAV, REKHA",0,INFO,
+customers,PAN_NORMALIZED,PV221780,pan,xpdph4056e,XPDPH4056E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221783,customer_name,"KAMMAR,  SUNIL","KAMMAR, SUNIL",0,INFO,
+customers,NAME_NORMALIZED,MC30050855,customer_name,Shrikant  Naik ,Shrikant Naik,0,INFO,
+customers,NAME_NORMALIZED,PV221822,customer_name,"MR.  TALWAR, NAVEEN.","MR. TALWAR, NAVEEN.",0,INFO,
+customers,NAME_NORMALIZED,MC30050953,customer_name,Shabana  Patil ,Shabana Patil,0,INFO,
+customers,NAME_NORMALIZED,PV221840,customer_name,"MENASINKAI,  IMRAN","MENASINKAI, IMRAN",0,INFO,
+customers,NAME_NORMALIZED,MC30050995,customer_name,Kavita  Biradar ,Kavita Biradar,0,INFO,
+customers,NAME_NORMALIZED,PV221867,customer_name,"ANGADI,  KIRAN","ANGADI, KIRAN",0,INFO,
+customers,PAN_NORMALIZED,PV221867,pan,virph9882e,VIRPH9882E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221870,pan,mrcpv4418s,MRCPV4418S,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221885,customer_name,"MR.  SHIROL, PRADEEP","MR. SHIROL, PRADEEP",0,INFO,
+customers,NAME_NORMALIZED,MC30051107,customer_name,Mary  Belagali ,Mary Belagali,0,INFO,
+customers,NAME_NORMALIZED,PV221912,customer_name,"SMT.  CHAVAN, SHILPA","SMT. CHAVAN, SHILPA",0,INFO,
+customers,NAME_NORMALIZED,PV221939,customer_name,"HUBLIKAR,  MAHESH","HUBLIKAR, MAHESH",0,INFO,
+customers,PAN_NORMALIZED,PV221939,pan,yrmpp2617f,YRMPP2617F,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV221972,customer_name,"SMT.  JADHAV, KAVERI","SMT. JADHAV, KAVERI",0,INFO,
+customers,PAN_NORMALIZED,PV221972,pan,xlopw4420e,XLOPW4420E,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221975,pan,TZXPD 1784 A,TZXPD1784A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV221999,pan,jrwpv7304p,JRWPV7304P,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV222011,customer_name,"NAIK,  PRASHANT","NAIK, PRASHANT",0,INFO,
+customers,NAME_NORMALIZED,PV222020,customer_name,"SANKESHWAR,  BHARATI.","SANKESHWAR, BHARATI.",0,INFO,
+customers,NAME_NORMALIZED,PV222026,customer_name,"SMT.  BELAGALI, ANITA","SMT. BELAGALI, ANITA",0,INFO,
+customers,NAME_NORMALIZED,PV222044,customer_name,"MR.  D'SOUZA, RAJESH","MR. D'SOUZA, RAJESH",0,INFO,
+customers,NAME_NORMALIZED,MC30051492,customer_name,Santosh  Kulkarni ,Santosh Kulkarni,0,INFO,
+customers,NAME_NORMALIZED,PV222074,customer_name,"MR.  JADHAV, SANTOSH","MR. JADHAV, SANTOSH",0,INFO,
+customers,PAN_NORMALIZED,PV222101,pan,DEPPR 3473 Q,DEPPR3473Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV222113,pan,drlpt3070o,DRLPT3070O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV222137,pan,yjcpw6483g,YJCPW6483G,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV222173,pan,UMIPE 4958 V,UMIPE4958V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV222221,pan,FCGPX 3969 D,FCGPX3969D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV222224,customer_name,"MR.  TALWAR, MALLIKARJUN","MR. TALWAR, MALLIKARJUN",0,INFO,
+customers,PAN_NORMALIZED,PV222242,pan,vaupl8389d,VAUPL8389D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV222251,customer_name,"FERNANDES,  DEEPAK.","FERNANDES, DEEPAK.",0,INFO,
+customers,NAME_NORMALIZED,PV222254,customer_name,"SMT.  SANKESHWAR, LAKSHMI","SMT. SANKESHWAR, LAKSHMI",0,INFO,
+customers,NAME_NORMALIZED,MC30051947,customer_name,Pooja  Nadaf ,Pooja Nadaf,0,INFO,
+customers,NAME_NORMALIZED,MC30051975,customer_name,Prakash  Shetty ,Prakash Shetty,0,INFO,
+customers,NAME_NORMALIZED,PV222296,customer_name,"SMT.  PAWAR, KAVITA","SMT. PAWAR, KAVITA",0,INFO,
+customers,PAN_NORMALIZED,PV222296,pan,CDQPL 2943 X,CDQPL2943X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,MC30052059,customer_name,Pooja  Kadam ,Pooja Kadam,0,INFO,
+customers,NAME_NORMALIZED,PV222314,customer_name,"MR.  KAMBLE, VEERESH","MR. KAMBLE, VEERESH",0,INFO,
+customers,PAN_NORMALIZED,PV222329,pan,vyrpi3116v,VYRPI3116V,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV222353,pan,bydpl9026q,BYDPL9026Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV222356,pan,avvpn3786a,AVVPN3786A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV222380,customer_name,"MR.  TALWAR, PRADEEP","MR. TALWAR, PRADEEP",0,INFO,
+customers,NAME_NORMALIZED,MC30052304,customer_name,Anil  Kadam ,Anil Kadam,0,INFO,
+customers,NAME_NORMALIZED,PV222542,customer_name,"SHETTY,  HARISH","SHETTY, HARISH",0,INFO,
+customers,NAME_NORMALIZED,PV222548,customer_name,"MADAR,  PRADEEP","MADAR, PRADEEP",0,INFO,
+customers,NAME_NORMALIZED,PV222563,customer_name,"SMT.  SANKESHWAR, PRIYA","SMT. SANKESHWAR, PRIYA",0,INFO,
+customers,PAN_NORMALIZED,PV222563,pan,NCDPZ 1778 A,NCDPZ1778A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV222566,pan,frlpq4810q,FRLPQ4810Q,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV222575,customer_name,"SMT.  BIRADAR, GEETA","SMT. BIRADAR, GEETA",0,INFO,
+customers,PAN_NORMALIZED,PV222578,pan,zofpx1069a,ZOFPX1069A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV222581,customer_name,"MR.  DESAI, ASHOK","MR. DESAI, ASHOK",0,INFO,
+customers,PAN_NORMALIZED,PV222614,pan,nunpa5170y,NUNPA5170Y,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV222632,pan,AARPG 6804 O,AARPG6804O,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV222647,pan,POVPR 3346 A,POVPR3346A,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV222683,pan,tswph8279x,TSWPH8279X,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV222689,customer_name,"SMT.  BAGEWADI, SUSHMA","SMT. BAGEWADI, SUSHMA",0,INFO,
+customers,NAME_NORMALIZED,PV222692,customer_name,"MR.  SAVADI, RAMESH","MR. SAVADI, RAMESH",0,INFO,
+customers,NAME_NORMALIZED,PV222704,customer_name,"NADAF,  MALLIKARJUN","NADAF, MALLIKARJUN",0,INFO,
+customers,PAN_NORMALIZED,PV222707,pan,ARRPI 5481 D,ARRPI5481D,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV222752,customer_name,"MR.  JOSHI, IMRAN","MR. JOSHI, IMRAN",0,INFO,
+customers,NAME_NORMALIZED,PV222797,customer_name,"PAWAR,  SUDHA","PAWAR, SUDHA",0,INFO,
+customers,PAN_NORMALIZED,PV222797,pan,mzppo2911n,MZPPO2911N,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV222800,pan,ebwpk6346t,EBWPK6346T,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV222842,pan,ygfpa3317c,YGFPA3317C,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,PAN_NORMALIZED,PV222893,pan,fippq8173k,FIPPQ8173K,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.
+customers,NAME_NORMALIZED,PV222911,customer_name,"KADAM,  DEEPAK.","KADAM, DEEPAK.",0,INFO,
+customers,PAN_NORMALIZED,PV222920,pan,EVTPJ 3238 H,EVTPJ3238H,0,INFO,Trimmed separators and uppercased; PAN validity assessed independently.

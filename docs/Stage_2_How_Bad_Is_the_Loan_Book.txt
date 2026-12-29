@@ -1,0 +1,64 @@
+1Meridian Crest Bank · Stage 2 How Bad Is the Loan Book, Really? · Developed by Talenciaglobal
+Meridian Crest Bank H U B B A L L I  ZO N E  ·  S TA G E  2  O F  3
+S T A G E  2
+How Bad Is the Loan Book, Really?
+Two departments, two numbers, one loan book. Find the truth, and what it is
+hiding.
+YOU  WORK  I N
+MySQL, then export to CSV
+YOU  WORK  W I T H
+Your clean tables from Stage 1 only
+W E I G H T
+35% of the total
+7  D E C E M B E R  2 0 2 6  ·  F ROM  M E E N A KS H I  R AO,  C H I E F  R I SK  O F F I C E R
+Thank you for the clean data. Now I need what I asked for.
+I have two numbers and no answer. I need one number I can defend in front of the Board, and I
+need to know what it is hiding: where the trouble is, where it is heading, and whether we are
+causing it ourselves.
+Meenakshi Rao
+B E F OR E  YOU  CA LC UL AT E  A NY T H I N G
+Look at how each department arrived at its ﬁgure. Write down which of the two you believe, and why, in no
+more than ﬁve lines. Keep it. You will come back to it at the end of this stage.
+T H E  Q U E S T I O N S
+Q U E S T I O N  2 .1
+How late is every loan, really?
+Using the RBI rules in the context document, work out how many days past due every loan
+was on 30 September 2026 and on 31 October 2026.
+Every payment you count, and every payment you leave out, must have a reason you can
+explain.
+D E L I V E R Days past due and category for every loan, on both dates.
+Q U E S T I O N  2 . 2
+Which number is right?
+Find the true share of bad loans in the zone. Then show the CRO exactly how Finance
+arrived at 3.1% and Risk at 4.4%: every difference, what caused it, and what it is worth in
+rupees.
+Recommend how the bank should calculate this ﬁgure from now on.
+D E L I V E R The true figure, a rupee-by-rupee reconciliation to each department's figure, and your recommendation.\n2Meridian Crest Bank · Stage 2 How Bad Is the Loan Book, Really? · Developed by Talenciaglobal
+Q U E S T I O N  2 . 3
+Is the bank lending itself into trouble?
+Show where the loan book moved between September and October, and where the leak
+into bad loans is.
+Branches insist that loans given out in the last days of a month, and loans that come
+through digital partners, are as good as any others. Test both claims fairly, and say how
+conﬁdent you are in your answer.
+D E L I V E R Where the book is moving, your verdict on each claim, and the evidence behind it.
+Q U E S T I O N  2 . 4
+Who should the committee worry about?
+Find the branches, products, loans and people the committee should be worried about
+now: where the bad loans are, which loans are showing early signs of trouble, and anything
+that looks wrong rather than merely unlucky.
+For every branch, give the rupees at stake and its collection efﬁciency in each of the last six
+months.
+STA N DA R D Collection efficiency for a month = amount collected against instalments due that month ÷ amount due that
+month.
+D E L I V E R Your findings, and every result table Stage 3 will need, exported as CSV files.
+AT  T H E  E N D  O F  T H I S  STAG E
+Go back to what you wrote before you started. Were you right? What did the data show that you did not
+expect?
+H A N D  O V E R  A T  T H E  E N D  O F  T H I S  S T A G E
+Your SQL script, extended with every analysis, each step commented.
+The true figure and your reconciliation to Finance's and Risk's figures, in rupees.
+Your result files: the CSV files you export. They are the only data you may use in Stage 3.
+Your note: your estimate from the start of the stage, and what you learned.
+When you hand this over, you will receive the Stage 3 brief. Stage 3 also uses the three Excel reference files already in
+your data pack.

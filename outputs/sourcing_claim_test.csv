@@ -1,0 +1,6 @@
+﻿test,group,loan_count,npa_loan_count,npa_loan_rate,wilson_95_low,wilson_95_high,npa_balance_rupees,book_balance_rupees,npa_balance_ratio,interpretation
+last_day_disbursement,N,6696,443,0.06615890083632019,0.06045057968971776,0.07236473940678148,309102563.65999997,7917885423.559999,0.03903852444495501,Observational; cohort mix and loan age can confound comparison.
+last_day_disbursement,Y,1570,101,0.0643312101910828,0.053226825472244804,0.07756244836573226,59685560.970000006,1827250392.93,0.03266413908073872,Observational; cohort mix and loan age can confound comparison.
+sourcing_channel,Branch,7785,517,0.06640976236351959,0.061089628345096396,0.07215760574938049,356480886.6,9559088054.880001,0.03729235305223633,Observational; cohort mix and loan age can confound comparison.
+sourcing_channel,Digital Partner,479,27,0.05636743215031315,0.03902480871881202,0.08076934323495502,12307238.030000001,183477956.48,0.06707747495182917,Observational; cohort mix and loan age can confound comparison.
+sourcing_channel,<NA>,2,0,0.0,0.0,0.6576280471103807,0.0,2569805.1300000004,0.0,Observational; cohort mix and loan age can confound comparison.

@@ -1,0 +1,48 @@
+﻿branch_ifsc,branch_name,branch_status,breach_loans,sanction_rupees,excess_rupees,recommended_control
+MCRB0001001,Hubballi Main Road,Active,2.0,1735000.0,435000.0,Dual approval pending file review
+MCRB0001002,Dharwad Station Road,Active,4.0,4391000.0,2491000.0,Dual approval pending file review
+MCRB0001003,Kalghatgi Market,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001004,Kundgol Vidyanagar,Active,1.0,690000.0,390000.0,Dual approval pending file review
+MCRB0001005,Navalgund Gandhi Chowk,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001006,Hubballi Old Town,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001007,Dharwad APMC Yard,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001008,Kalghatgi Court Circle,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001009,Chikkodi Bus Stand,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001010,Bailhongal Nehru Nagar,Active,1.0,890000.0,290000.0,Dual approval pending file review
+MCRB0001011,Athani Shivaji Road,Active,1.0,3865000.0,865000.0,Dual approval pending file review
+MCRB0001012,Nippani Main Road,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001013,Belagavi Station Road,Active,23.0,14221000.0,6621000.0,Dual approval pending file review
+MCRB0001014,Gokak Market,Active,2.0,1509000.0,309000.0,Dual approval pending file review
+MCRB0001015,Mudhol Vidyanagar,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001016,Vijayapura Gandhi Chowk,Active,1.0,1694000.0,694000.0,Dual approval pending file review
+MCRB0001017,Bagalkot Old Town,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001018,Jamkhandi APMC Yard,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001019,Indi Court Circle,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001020,Ron Bus Stand,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001021,Gadag Nehru Nagar,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001022,Haveri Shivaji Road,Active,1.0,2721000.0,1221000.0,Dual approval pending file review
+MCRB0001023,Ranebennur Main Road,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001024,Savanur Station Road,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001025,Kumta Market,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001026,Karwar Vidyanagar,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0101,Chikkodi Pavanpur Branch,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0102,Bailhongal Pavanpur Branch,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0103,Athani Pavanpur Branch,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0104,Nippani Pavanpur Branch,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0105,Belagavi Pavanpur Branch,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0106,Gokak Pavanpur Branch,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0107,Chikkodi Main Road (PUCB),Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0108,Mudhol Pavanpur Branch,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0109,Vijayapura Pavanpur Branch,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0110,Bagalkot Pavanpur Branch,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0111,Jamkhandi Pavanpur Branch,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0112,Indi Pavanpur Branch,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV1007,Ranebennur Pavanpur Branch,Active,1.0,3358000.0,1858000.0,Dual approval pending file review
+MCRB0PV1012,Savanur Pavanpur Branch,Active,0.0,0.0,0.0,Routine delegated approval
+MCRB0001027,Kalghatgi Bus Stand,Closed,0.0,0.0,0.0,Routine delegated approval
+MCRB0001028,Athani Old Town,Closed,0.0,0.0,0.0,Routine delegated approval
+MCRB0001029,Jamkhandi Old Town,Closed,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0113,Chikkodi APMC Yard (PUCB),Closed,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0114,Bailhongal Market (PUCB),Closed,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV0115,Vijayapura Station Road (PUCB),Closed,0.0,0.0,0.0,Routine delegated approval
+MCRB0PV1019,Mudhol Market (PUCB),Closed,0.0,0.0,0.0,Routine delegated approval

@@ -1,0 +1,69 @@
+1Meridian Crest Bank · Stage 3 What Should the Board Do? · Developed by Talenciaglobal
+Meridian Crest Bank H U B B A L L I  ZO N E  ·  S TA G E  3  O F  3
+S T A G E  3
+What Should the Board Do?
+Turn your findings into something the Board can test, read in seconds and act on.
+YOU  WORK  I N
+Excel
+YOU  WORK  W I T H
+Your Stage 2 CSV files and the
+bank's three Excel reference files
+W E I G H T
+30% of the total
+1 0  D E C E M B E R  2 0 2 6  ·  F ROM  M E E N A KS H I  R AO,  C H I E F  R I SK  O F F I C E R
+On 14 December I will have ten minutes with the committee. They will not read a report.
+Give me one page I can use without you in the room: something I can test, something that tells
+the story at a glance, and a recommendation I can defend.
+Meenakshi Rao
+T H E  Q U E S T I O N S
+Questions 3.1 to 3.4 each build one panel of the CRO's dashboard. Question 3.5 brings the panels together and
+turns them into a decision.
+Q U E S T I O N  3 .1
+What must the bank set aside, and what if it gets worse?
+Using the bank's provisioning rates, work out what the bank must set aside for this book,
+branch by branch.
+Then let the CRO test it: if part of today's SMA-2 loans turn bad next month, what happens
+to the amount the bank must set aside? The CRO wants to change that assumption herself
+and see the answer immediately.
+D E L I V E R Panel 1 what the bank must set aside, and how it responds as the assumption changes.
+Q U E S T I O N  3 . 2
+Where are the bad loans, and who approved them?
+Show the committee whether the bad loans are spread across the zone or concentrated, by
+branch and by product.
+Then show whether the bank's own approval limits were respected when the loans were
+made, and who did not respect them.
+D E L I V E R Panel 2 where the bad loans sit, and every loan approved above its officer's limit.\n2Meridian Crest Bank · Stage 3 What Should the Board Do? · Developed by Talenciaglobal
+Q U E S T I O N  3 . 3
+Where is the book heading?
+Show how the book moved between September and October, and how loans behave as they
+age, so that the answers to your Stage 2 tests are obvious at a glance to someone who has
+not read your analysis.
+D E L I V E R Panel 3 the movement of the book and how loans perform with age.
+Q U E S T I O N  3 . 4
+Two numbers become one
+Give the CRO one picture that takes the Board from Finance's 3.1%, through every
+correction you found, to the true ﬁgure, and on to Risk's 4.4%. Every step must carry its
+value in rupees.
+D E L I V E R Panel 4 the picture that explains the two numbers.
+Q U E S T I O N  3 . 5
+The dashboard and the decision
+Bring everything onto one page the CRO can use without you: the headline ﬁgures, your
+four panels and a watchlist of the loans and branches to act on ﬁrst. She must be able to
+look at any region, product, source bank or sourcing channel on its own, and every panel
+must follow.
+Then write one page to the Board's risk committee: how the 25 recovery ofﬁcers should be
+split, and why; which branches should lose their lending powers, and on what test; and
+what must be ﬁxed in the bank's data before April 2027. For every recommendation, say
+what it costs, who it affects, and what would prove you wrong.
+STA N DA R D
+Every title states a finding, not just a subject.
+Each category keeps the same colour on every panel.
+Every figure on the page matches your Stage 2 results to the rupee.
+The page works for someone who has never seen your analysis.
+D E L I V E R The one-page dashboard, exported as a PDF, and the one-page recommendation.
+H A N D  O V E R  A T  T H E  E N D  O F  T H I S  S T A G E
+Your Excel workbook, with every model, panel and the dashboard. Keep inputs separate, and do not type
+numbers into formulas.
+The dashboard, exported as a one-page PDF.
+Your recommendation to the Board's risk committee, on one page.
+This is the last stage of the case.

@@ -1,0 +1,77 @@
+1Meridian Crest Bank · Stage 1 Can We Trust the Data? · Developed by Talenciaglobal
+Meridian Crest Bank H U B B A L L I  ZO N E  ·  S TA G E  1  O F  3
+S T A G E  1
+Can We Trust the Data?
+Load the bank's delivery, clean it, and prove that nothing was lost on the way.
+YO U  WO R K  I N
+MySQL
+YO U  WO R K  W I T H
+All 18 files, loaded into your Stage 0
+structure
+W E I G H T
+30% of the total
+3  D E C E M B E R  2 0 2 6  ·  F ROM  A RV I N D  KULK A RN I ,  H E A D  O F  DATA  PL AT F ORM
+The vendor says the migration is ﬁne. I would like to know that for myself before anyone
+calculates a single number from it.
+Load it, clean it, and tell me what was wrong, how much of it there was, and what it was worth.
+Whatever you change, I need to be able to see why.
+Arvind Kulkarni
+T H E  Q U E S T I O N S
+Q U E S T I O N  1 .1
+Is everything here?
+Load the bank's delivery into your database. Prove that what you now hold is exactly what
+the bank says it sent, and explain every difference.
+The pipeline team also says October's data loaded fully into the bank's data warehouse. Is
+that true?
+D E L I V E R A file-by-file comparison of what was sent against what you hold, and your answer on the warehouse, with
+evidence.
+Q U E S T I O N  1 . 2
+How bad is it?
+Before you ﬁx anything, ﬁnd out how bad this data is: which tables, which columns, and
+which source system the problems come from.
+D E L I V E R A summary of the problems you found, where they sit, and how many rows each affects.\n2Meridian Crest Bank · Stage 1 Can We Trust the Data? · Developed by Talenciaglobal
+Q U E S T I O N  1 . 3
+Clean the customer records
+Every customer record must carry a clean name, a valid PAN and a valid mobile number. Fix
+what can be ﬁxed. List what cannot be ﬁxed, with the reason.
+S TA N DA R D
+PAN 10 characters: five letters, four digits, one letter. The fourth character shows the holder type: P for an individual,
+C for a company.
+Mobile: 10 digits, starting with 6, 7, 8 or 9.
+Q U E S T I O N  1 . 4
+One borrower, one identity
+The RBI judges a borrower, not a loan, so the bank must know who its borrowers really are.
+Give every real person in the zone one identity, and be ready to defend every match you
+made and every match you refused.
+D E L I V E R A table that links every customer number to one real borrower, and the number of real borrowers in the
+zone.
+Q U E S T I O N  1 . 5
+A usable loan book
+Every loan must appear exactly once, in its correct version. Every amount, rate, tenure and
+date must be in a form you can calculate with.
+Q U E S T I O N  1 . 6
+Do the loan terms add up?
+For every loan, check that the EMI on record is the one its amount, rate and tenure
+produce. Where it is not, decide what is wrong, and why.
+S TA N DA R D EMI  P  r × 1  r)n ÷ 1  r)n  1, where P is the amount, r the monthly interest rate (annual rate  12 
+100 and n the number of monthly instalments.
+Q U E S T I O N  1 . 7
+The right branch and the right money
+Every loan must sit with the branch that holds it today. Every payout and every item of
+security must be usable, and must make sense against the loan it belongs to.\n3Meridian Crest Bank · Stage 1 Can We Trust the Data? · Developed by Talenciaglobal
+Q U E S T I O N  1 . 8
+Breaches of the bank's lending rules
+Flag every loan that breaks one of the bank's lending rules, with the rupees involved. Flag
+them; do not delete them.
+S TA N DA R D
+The borrower must be no older than 70 when the loan ends.
+The total paid out must not exceed the amount sanctioned.
+The first EMI must not fall due before the loan was paid out.
+Gold loans must stay within the RBI loan-to-value limit: 85% up to ₹2.5 lakh, 80% above ₹2.5 lakh up to ₹5 lakh, 75%
+above ₹5 lakh.
+H A N D  O V E R  A T  T H E  E N D  O F  T H I S  S T A G E
+Your SQL script, extended to load and clean the data, with every step commented.
+Clean tables that the rest of the case will use.
+A data quality log: every problem you found, the rule you applied, the rows affected and the rupees
+involved, reconciled back to the bank's delivery.
+When you hand this over, you will receive the Stage 2 brief.
